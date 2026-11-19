@@ -1,0 +1,229 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"> <title>Digi Sangam | NFC Cards, QR Solutions &amp; Digital Branding | Pan India</title> <meta name="description" content="Digi Sangam, Pan India: NFC digital visiting cards, Google review cards, digital menus, QR code products, websites and digital marketing for businesses across India."> <meta name="theme-color" content="#101B35"> <meta property="og:title" content="Digi Sangam | One Destination. Multiple Solutions."> <meta property="og:description" content="NFC cards, QR solutions, websites and digital branding for Indian businesses. Based in serving Pan India."> <meta property="og:type" content="website"> <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101B35'/%3E%3Cpath d='M18 44V20h12c9 0 14 5 14 12s-5 12-14 12H18z' fill='none' stroke='%2300C2B8' stroke-width='5'/%3E%3Ccircle cx='46' cy='18' r='5' fill='%23D4AF37'/%3E%3C/svg%3E"> <link rel="preconnect" href="https://fonts.googleapis.com"> <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"> <style> :root{ --bg:#F6F3EC; --bg-alt:#ECE8DD; --ink:#101B35; --ink-soft:#4A5268; --accent:#00A79E; --accent-bright:#00C2B8; --gold:#D4AF37; --line:#D6D1C3; --card:#FBF9F4; --display:'Fraunces',Georgia,serif; --body:'Manrope',system-ui,sans-serif; --wa:#128C4A; } *{box-sizing:border-box;margin:0;padding:0} html{scroll-behavior:smooth;scroll-padding-top:80px} body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased;padding-bottom:0} img{max-width:100%;display:block} a{color:inherit} h1,h2,h3{font-family:var(--display);line-height:1.15;font-weight:700;letter-spacing:-.01em} .wrap{width:min(1180px,92%);margin-inline:auto} section{padding:96px 0} .eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--accent);display:flex;align-items:center;gap:10px;margin-bottom:14px} .eyebrow svg{width:16px;height:16px;flex:none} h2{font-size:clamp(1.9rem,4vw,2.9rem);margin-bottom:18px} .lead{color:var(--ink-soft);max-width:60ch}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:10px;font-weight:700;font-size:.95rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s}
+.btn:active{transform:scale(.97)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:
+#0e7740}
+.btn-call{background:transparent;border-color:var(--ink);color:var(--ink)}
+.btn-call:hover{background:var(--ink);color:var(--bg)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-sm{padding:8px 14px;font-size:.85rem;border-radius:8px}
+
+/* Header */
+header{position:sticky;top:0;z-index:50;background:var(--ink);color:var(--bg);border-bottom:3px solid var(--gold)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.25rem}
+.logo svg{width:34px;height:34px}
+.logo small{display:block;font-family:var(--body);font-weight:500;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-bright);margin-top:-3px}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a{text-decoration:none;font-size:.9rem;font-weight:600;opacity:.88}
+nav a:hover{opacity:1;color:var(--accent-bright)}
+.nav-cta{display:flex;gap:8px;align-items:center}
+.nav-cta .btn-call{border-color:var(--bg);color:var(--bg)}
+.nav-cta .btn-call:hover{background:var(--bg);color:var(--ink)}
+.burger{display:none;background:none;border:0;color:var(--bg);cursor:pointer;padding:6px}
+.burger svg{width:28px;height:28px}
+
+/* Hero */
+.hero{padding:70px 0 100px;background:var(--bg);position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,5.4vw,4rem);margin-bottom:20px}
+.hero h1 em{font-style:normal;color:var(--accent);position:relative;white-space:nowrap}
+.proof{font-weight:600;margin-bottom:26px;color:var(--ink-soft);max-width:52ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+.micro{font-size:.84rem;color:var(--ink-soft);display:flex;gap:8px;align-items:center}
+.micro svg{width:16px;height:16px;color:var(--accent)}
+.hero-visual{position:relative;min-height:380px}
+.hero-photo{width:100%;height:420px;object-fit:cover;border-radius:6px 90px 6px 6px;border:3px solid var(--ink)}
+.nfc-badge{position:absolute;left:-34px;bottom:-30px;background:var(--ink);color:var(--bg);padding:18px 20px;border-radius:14px;width:210px;box-shadow:8px 8px 0 var(--gold)}
+.nfc-badge b{font-family:var(--display);font-size:1.05rem;display:block}
+.nfc-badge span{font-size:.78rem;opacity:.8}
+.nfc-badge svg{width:34px;height:34px;color:var(--accent-bright);margin-bottom:6px}
+.bgnode{position:absolute;pointer-events:none;opacity:.5}
+
+/* Trust */
+.trust{background:var(--ink);color:var(--bg);padding:48px 0}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.stat{padding-left:18px;border-left:3px solid var(--gold)}
+.stat b{font-family:var(--display);font-size:2.2rem;display:block;color:var(--accent-bright);line-height:1.1}
+.stat span{font-size:.88rem;opacity:.85}
+
+/* Services */
+.sv-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:46px;flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:10px;grid-column:span 2}
+.card.wide{grid-column:span 3}
+.card.tall{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.card.tall p{color:
+#C7CCDA}
+.card.tall .price{color:var(--gold)}
+.card .ico{width:46px;height:46px;border-radius:12px;background:var(--bg-alt);display:grid;place-items:center;color:var(--accent)}
+.card.tall .ico{background:rgba(0,194,184,.15);color:var(--accent-bright)}
+.card .ico svg{width:24px;height:24px}
+.card h3{font-size:1.2rem}
+.card p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.price{font-weight:700;font-size:.9rem;color:var(--accent)}
+.card .btn{align-self:flex-start;margin-top:6px}
+.more-list{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.more-list h3{font-size:1.15rem;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid var(--gold)}
+.more-list ul{list-style:none;display:grid;gap:9px}
+.more-list li{display:flex;gap:10px;font-size:.93rem;align-items:flex-start}
+.more-list li svg{width:14px;height:14px;margin-top:6px;flex:none;color:var(--accent)}
+
+/* About */
+.about{background:var(--bg-alt)}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.owner{display:flex;align-items:center;gap:18px;margin-bottom:26px}
+.avatar{width:84px;height:84px;border-radius:50%;background:var(--ink);color:var(--gold);font-family:var(--display);font-size:1.9rem;font-weight:700;display:grid;place-items:center;border:3px solid var(--gold);flex:none}
+.owner b{font-family:var(--display);font-size:1.2rem;display:block}
+.owner span{font-size:.85rem;color:var(--ink-soft)}
+.about-copy p{margin-bottom:16px;color:var(--ink-soft)}
+.about-copy p:first-of-type{color:var(--ink);font-size:1.08rem}
+.diffs{list-style:none;display:grid;gap:14px}
+.diffs li{background:var(--card);border:1.5px solid var(--line);border-left:5px solid var(--accent);border-radius:10px;padding:16px 18px;font-size:.94rem}
+.diffs li b{display:block;font-family:var(--display);font-size:1.02rem;margin-bottom:2px}
+.diffs li:nth-child(even){margin-left:28px;border-left-color:var(--gold)}
+
+/* Gallery */
+.gal{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:150px;gap:14px;margin-top:40px}
+.gal figure{position:relative;border-radius:12px;overflow:hidden;border:1.5px solid var(--line);background:var(--bg-alt)}
+.gal figure:nth-child(1){grid-column:span 3;grid-row:span 2}
+.gal figure:nth-child(2){grid-column:span 3}
+.gal figure:nth-child(3){grid-column:span 2}
+.gal figure:nth-child(4){grid-column:span 1}
+.gal figure:nth-child(5){grid-column:span 2;grid-row:span 2}
+.gal figure:nth-child(6){grid-column:span 2}
+.gal figure:nth-child(7){grid-column:span 2}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 9px;font-size:.78rem;font-weight:600;color:#fff;background:linear-gradient(transparent,rgba(16,27,53,.85))}
+
+/* Testimonials */
+.testi{background:var(--ink);color:var(--bg)}
+.testi h2{color:var(--bg)}
+.t-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:22px;margin-top:40px}
+.tcard{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:26px}
+.tcard:nth-child(2){margin-top:34px}
+.stars{display:flex;gap:3px;margin-bottom:12px;color:var(--gold)}
+.stars svg{width:18px;height:18px}
+.tcard p{font-size:.96rem;margin-bottom:16px;color:
+#DDE1EC}
+.tcard b{display:block;font-family:var(--display)}
+.tcard span{font-size:.82rem;color:var(--accent-bright)}
+
+/* Pricing */
+.price-list{margin-top:36px;max-width:860px;border-top:2px solid var(--ink)}
+.pr{display:flex;justify-content:space-between;gap:18px;align-items:baseline;padding:17px 4px;border-bottom:1px dashed var(--line)}
+.pr div b{font-family:var(--display);font-size:1.08rem;display:block}
+.pr div span{font-size:.85rem;color:var(--ink-soft)}
+.pr strong{font-family:var(--display);font-size:1.15rem;color:var(--accent);white-space:nowrap}
+.note{margin-top:20px;font-size:.88rem;color:var(--ink-soft);max-width:60ch}
+
+/* Contact */
+.contact{background:var(--bg-alt)}
+.c-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;margin-top:36px}
+.map{border-radius:14px;overflow:hidden;border:3px solid var(--ink);min-height:380px}
+.map iframe{width:100%;height:100%;min-height:380px;border:0}
+.hours{width:100%;border-collapse:collapse;margin:18px 0 26px;font-size:.94rem}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:700}
+.methods{display:grid;gap:12px}
+.methods a.m{display:flex;gap:14px;align-items:center;text-decoration:none;background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:13px 16px;font-size:.93rem}
+.methods a.m:hover{border-color:var(--accent)}
+.methods a.m svg{width:22px;height:22px;color:var(--accent);flex:none}
+.methods a.m small{display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-soft)}
+.c-info h3{font-size:1.2rem}
+
+/* Footer */
+footer{background:var(--ink);color:var(--bg);padding:72px 0 30px}
+.f-grid{display:grid;grid-template-columns:1.3fr .7fr 1fr;gap:44px;align-items:start}
+.f-grid h3{font-size:1.5rem;margin-bottom:8px}
+.f-grid p{color:
+#B9BFD0;font-size:.92rem;max-width:34ch}
+.f-links{list-style:none;display:grid;gap:9px;font-size:.92rem}
+.f-links a{text-decoration:none;color:
+#DDE1EC}
+.f-links a:hover{color:var(--accent-bright)}
+.f-cta .btn{width:100%;justify-content:center;padding:18px;font-size:1.05rem}
+.f-cta p{margin-top:12px}
+.built{margin-top:52px;padding-top:22px;border-top:1px solid rgba(255,255,255,.15);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.82rem;color:
+#B9BFD0}
+.built .tag{text-transform:lowercase}
+
+/* Sticky bar */
+.sticky-bar{display:none}
+
+/* Responsive */
+@media(max-width:1080px){
+.hero-grid{gap:36px}
+.cards{grid-template-columns:repeat(2,1fr)}
+.card,.card.wide{grid-column:span 1}
+.t-grid{grid-template-columns:1fr 1fr}
+.tcard:nth-child(2){margin-top:0}
+nav ul{gap:18px}
+}
+@media(max-width:820px){
+section{padding:72px 0}
+nav{position:absolute;top:71px;left:0;right:0;background:var(--ink);padding:0 4%;max-height:0;overflow:hidden;transition:max-height .3s}
+nav.open{max-height:360px;border-bottom:3px solid var(--gold)}
+nav ul{flex-direction:column;gap:0;padding:8px 0 14px}
+nav li a{display:block;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.burger{display:block}
+.hero-grid,.about-grid,.c-grid,.f-grid,.more-list{grid-template-columns:1fr}
+.hero-photo{height:300px}
+.nfc-badge{left:12px;bottom:-26px}
+.trust-grid{grid-template-columns:1fr 1fr}
+.gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:140px}
+.gal figure:nth-child(n){grid-column:span 1;grid-row:span 1}
+.gal figure:nth-child(1){grid-column:span 2;grid-row:span 2}
+.t-grid{grid-template-columns:1fr}
+.diffs li:nth-child(even){margin-left:0}
+body{padding-bottom:70px}
+.sticky-bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);padding:10px 4% calc(10px + env(safe-area-inset-bottom,0px));border-top:3px solid var(--gold)}
+.sticky-bar .btn{justify-content:center}
+.sticky-bar .btn-call{border-color:var(--bg);color:var(--bg)}
+}
+@media(max-width:520px){
+.nav-cta .btn span{display:none}
+.nav-cta .btn{padding:9px 11px}
+.logo small{display:none}
+.cards{grid-template-columns:1fr}
+.hero-cta .btn{width:100%;justify-content:center}
+.trust-grid{grid-template-columns:1fr}
+.pr{flex-direction:column;gap:4px}
+.hero{padding-top:44px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+
+</head> <body> <svg width="0" height="0" style="position:absolute" aria-hidden="true"> <defs> <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.100l-.8 1c-.1.200-.3.200-.5.100-1.500-.7-2.400-1.300-3.400-2.900-.3-.4.300-.4.800-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.100-.7.300-.7.700-1 1.500-1 2.400.1 1 .5 2 1.100 2.800 1.200 1.700 2.700 3 4.600 3.800 1.700.7 2.400.7 3.200.6.5-.1 1.500-.6 1.700-1.200.2-.6.200-1.100.1-1.200-.1-.2-.3-.2-.5-.4z"/></symbol> <symbol id="i-call" viewBox="0 0 24 24"><path fill="currentColor" d="M6.600 10.800a15 15 0 0 0 6.600 6.600l2.200-2.200a1 1 0 0 1 1-.25 11.400 11.400 0 0 0 3.600.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.300.2 2.500.6 3.600a1 1 0 0 1-.25 1z"/></symbol> <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l3 6.900 7.500.7-5.700 5 1.700 7.400L12 18l-6.500 4 1.700-7.400-5.700-5 7.500-.7z"/></symbol> <symbol id="i-chip" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 8a9 9 0 0 1 0 8M9 6a13 13 0 0 1 0 12M13 4a17 17 0 0 1 0 16"/><rect x="16" y="8" width="5" height="8" rx="1.500"/></g></symbol> <!-- motif: circuit node --> <symbol id="m-node" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="20" r="4"/><path d="M12 20h10l6-8h8"/><path d="M22 20l6 8h8"/><circle cx="36" cy="12" r="2.500" fill="currentColor"/><circle cx="36" cy="28" r="2.500" fill="currentColor"/></g></symbol> </defs> </svg> <header> <div class="wrap nav"> <a href="#top" class="logo" aria-label="Digi Sangam home"> <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#00C2B8"/><path d="M18 46V18h13c10 0 15 6 15 14s-5 14-15 14H18z" fill="none" stroke="#101B35" stroke-width="6"/><circle cx="48" cy="16" r="5" fill="#D4AF37"/></svg> <span>Digi Sangam<small>Pan India</small></span> </a> <nav id="nav" aria-label="Main"> <ul> <li><a href="#services">Products</a></li> <li><a href="#about">About</a></li> <li><a href="#pricing">Pricing</a></li> <li><a href="#reviews">Reviews</a></li> <li><a href="#contact">Contact</a></li> </ul> </nav> <div class="nav-cta"> <a class="btn btn-call btn-sm" href="tel:+915123525283" aria-label="Call Digi Sangam"><svg><use href="#i-call"/></svg><span>Call</span></a> <a class="btn btn-wa btn-sm" href="https://wa.me/918765438401?text=Hello%20Digi%20Sangam%2C%20I%20found%20your%20website%20and%20want%20to%20know%20more%20about%20your%20services." aria-label="WhatsApp Digi Sangam"><svg><use href="#i-wa"/></svg><span>WhatsApp</span></a> <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button> </div> </div> </header> <main id="top"> <!-- HERO --> <section class="hero"> <svg class="bgnode" style="top:30px;right:4%;width:90px;color:var(--line)"><use href="#m-node"/></svg> <svg class="bgnode" style="bottom:20px;left:2%;width:70px;color:var(--line)"><use href="#m-node"/></svg> <div class="wrap hero-grid"> <div> <div class="eyebrow"><svg><use href="#m-node"/></svg>Kanpur's new-generation digital studio</div> <h1>Tap once, and your whole business is <em>in their phone!</em></h1> <p class="proof">NFC visiting cards, Google review cards, digital menus and websites, made in Kanpur and delivered to businesses across India.</p> <div class="hero-cta"> <a class="btn btn-wa" href="https://wa.me/918765438401?text=Hello%20Digi%20Sangam%2C%20I%20want%20to%20get%20an%20NFC%20card%20or%20digital%20solution%20for%20my%20business.%20Please%20share%20details." ><svg><use href="#i-wa"/></svg>Chat on WhatsApp</a> <a class="btn btn-call" href="tel:+915123525283"><svg><use href="#i-call"/></svg>Call +91 51235 25283</a> </div> <p class="micro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Open Mon–Sat, 8 AM to 11 PM. Replies on WhatsApp within the hour.</p> </div> <div class="hero-visual"> <img class="hero-photo" src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&auto=format&fit=crop" alt="Customer paying with a phone tap at a counter" width="800" height="560"> <div class="nfc-badge"><svg><use href="#i-chip"/></svg><b>Tap. Scan. Done.</b><span>One touch opens your profile, menu or review page.</span></div> </div> </div> </section> <!-- TRUST --> <div class="trust"> <div class="wrap trust-grid"> <div class="stat"><b>2025</b><span>Founded in Kanpur by a young team</span></div> <div class="stat"><b>20</b><span>Products and services under one roof</span></div> <div class="stat"><b>Pan India</b><span>Cards shipped to your door</span></div> <div class="stat"><b>15 hrs</b><span>Open every day, Monday to Saturday</span></div> </div> </div> <!-- SERVICES --> <section id="services"> <div class="wrap"> <div class="sv-head"> <div> <div class="eyebrow"><svg><use href="#m-node"/></svg>What we make</div> <h2>Smart cards your customers actually use</h2> <p class="lead">Every product is programmed and tested by us before it ships. No app download for your customer, just a tap or a scan.</p> </div> </div> <div class="cards"> <article class="card wide tall"> <div class="ico"><svg><use href="#i-chip"/></svg></div> <h3>NFC Digital Visiting Card</h3> <p>Share your number, website, catalogue and location with one tap. Works on iPhone and Android, and you can update details anytime.</p> <span class="price">From ₹499</span> <a class="btn btn-wa btn-sm" href="https://wa.me/918765438401?text=Hello%20Digi%20Sangam%2C%20I%20want%20to%20order%20an%20NFC%20Digital%20Visiting%20Card.%20Please%20share%20designs%20and%20price."><svg><use href="#i-wa"/></svg>Order on WhatsApp</a> </article> <article class="card wide"> <div class="ico"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg></div> <h3>NFC Google Review Card &amp; Standee</h3> <p>Customer taps the card or standee at your counter and lands directly on your Google review box. More reviews, less asking.</p> <span class="price">Card from ₹699 · Standee from ₹1499</span> <a class="btn btn-wa btn-sm" href="https://wa.me/918765438401?text=Hello%20Digi%20Sangam%2C%20I%20want%20NFC%20Google%20Review%20cards%20or%20a%20standee%20for%20my%20shop.%20Please%20share%20details."><svg><use href="#i-wa"/></svg>Ask about review cards</a> </article> <article class="card"> <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"><path d="M7 3v8M10 3v8M7 7h3M8.500 11v10M16 3c-2 2-2 6 0 8v10"/></svg></div> <h3>Digital Menu Cards &amp; Table Stickers</h3> <p>Guests tap the sticker on the table and see your live menu. Change prices without reprinting.</p> <span class="price">Stickers from ₹299 each</span> <a class="btn btn-wa btn-sm" href="https://wa.me/918765438401?text=Hello%20Digi%20Sangam%2C%20I%20run%20a%20restaurant%2Fcafe%20and%20want%20a%20digital%20menu%20with%20NFC%20table%20stickers."><svg><use href="#i-wa"/></svg>Get menu quote</a> </article> <article class="card"> <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v2M17 20h4"/></svg></div> <h3>QR Code Cards &amp; Table Standees</h3> <p>Printed QR products for payments, menus, catalogues or your Instagram. Sturdy standees for counters and tables.</p> <span class="price">From ₹1499</span> <a class="btn btn-wa btn-sm" href="https://wa.me/918765438401?text=Hello%20Digi%20Sangam%2C%20I%20need%20QR%20Code%20cards%20or%20table%20standees.%20Please%20share%20options."><svg><use href="#i-wa"/></svg>Ask on WhatsApp</a> </article> <article class="card"> <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800"><rect x="2" y="6" width="20" height="13" rx="2.500"/><path d="M2 10.500h20M6 15h5"/></svg></div> <h3>Custom PVC NFC &amp; Display Cards</h3> <p>Your logo, your colours, glossy or matte PVC. Business display cards and fully customised QR or NFC products.</p> <span class="price">Quote after design</span> <a class="btn btn-wa btn-sm" href="https://wa.me/918765438401?text=Hello%20Digi%20Sangam%2C%20I%20want%20customised%20PVC%20NFC%20cards%20with%20my%20logo.%20Please%20guide%20me."><svg><use href="#i-wa"/></svg>Customise mine</a> </article> <article class="card wide"> <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8M12 18v3"/></svg></div> <h3>Website, Branding &amp; Digital Marketing</h3> <p>A fast mobile-friendly website, logo and graphic design, Google Business Profile setup, social media management and ad campaigns. One team handles it all so nothing falls between agencies.</p> <span class="price">Websites from ₹4,999</span> <a class="btn btn-wa btn-sm" href="https://wa.me/918765438401?text=Hello%20Digi%20Sangam%2C%20I%20want%20a%20website%20and%20digital%20marketing%20for%20my%20business.%20Please%20call%20or%20message%20me."><svg><use href="#i-wa"/></svg>Discuss my project</a> </article> </div>
+<div class="more-list">
+  <div>
+    <h3>All Products</h3>
+    <ul>
+      <li><svg><use href="#m-node"/></svg>NFC Digital Visiting Cards</li>
+      <li><svg><use href="#m-node"/></svg>NFC Google Review Cards</li>
+      <li><svg><use href="#m-node"/></svg>NFC Digital Menu Cards</li>
+      <li><svg><use href="#m-node"/></svg>NFC Table Menu Stickers</li>
+      <li><svg><use href="#m-node"/></svg>NFC Google Review Standees</li>
+      <li><svg><use href="#m-node"/></svg>NFC Business Display Cards</li>
+      <li><svg><use href="#m-node"/></svg>QR Code Cards and Table Standees</li>
+      <li><svg><use href="#m-node"/></svg>Customized PVC NFC Cards and QR Products</li>
+    </ul>
+  </div>
+  <div>
+    <h3>All Services</h3>
+    <ul>
+      <li><svg><use href="#m-node"/></svg>Digital Business Profile Creation</li>
+      <li><svg><use href="#m-node"/></svg>Digital Menu Setup</li>
+      <li><svg><use href="#m-node"/></svg>Google Business Profile Setup and Optimization</li>
+      <li><svg><use href="#m-node"/></svg>Google Review Management Solutions</li>
+      <li><svg><use href="#m-node"/></svg>Website Design and Development</li>
+      <li><svg><use href="#m-node"/></svg>Logo Design and Branding, Graphic Design</li>
+      <li><svg><use href="#m-node"/></svg>Social Media Management and Marketing</li>
+      <li><svg><use href="#m-node"/></svg>Business Digitalization Solutions</li>
+    </ul>
+  </div>
+</div>
+</div> </section> <!-- ABOUT --> <section class="about" id="about"> <div class="wrap about-grid"> <div class="about-copy"> <div class="eyebrow"><svg><use href="#m-node"/></svg>About Digi Sangam</div> <h2>A startup by the new generation, for a new India</h2> <div class="owner"> <div class="avatar" aria-hidden="true">RS</div> <div><b>Rudra Pratap Saini</b><span>Founder, Kanpur</span></div> </div> <p>I started Digi Sangam in 2025 after watching my uncle, who runs a small shop in Kanpur, hand out paper visiting cards that people threw away within a week. I thought, why can't one tap on a phone do all of that?</p> <p>We are a young team and we are not shy about it. We learn fast, we answer every message ourselves, and we would rather fix your card for free than lose your trust.</p> <p>Whether you run a dhaba in Kanpur or a clinic in Pune, the idea is the same: one destination, multiple solutions, and a person you can actually call.</p> </div> <ul class="diffs"> <li><b>Every card tested before dispatch</b>We tap it on both iPhone and Android before it leaves Kanpur.</li> <li><b>You speak to the founder</b>Calls and WhatsApp are answered by the team that makes your product.</li> <li><b>Update anytime, no reprint</b>Change your number, menu or link and the same card keeps working.</li> <li><b>Design, print and setup in one place</b>No running between a designer, a printer and a web developer.</li> <li><b>Open late</b>We are reachable till 11 PM, because shop owners work late too.</li> </ul> </div> </section> <!-- GALLERY --> <section id="gallery"> <div class="wrap"> <div class="eyebrow"><svg><use href="#m-node"/></svg>Where it works</div> <h2>Digital tools in everyday Indian businesses</h2> <div class="gal"> <figure><img loading="lazy" src="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?w=800&auto=format&fit=crop" alt="Contactless tap payment at a shop counter" width="800" height="600"><figcaption>Tap-to-open profile at the counter</figcaption></figure> <figure><img loading="lazy" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop" alt="Restaurant interior with tables" width="800" height="600"><figcaption>Digital menus for cafes and restaurants</figcaption></figure> <figure><img loading="lazy" src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&auto=format&fit=crop" alt="Customer using a card to pay" width="800" height="600"><figcaption>PVC smart cards</figcaption></figure> <figure><img loading="lazy" src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&auto=format&fit=crop" alt="Person holding a smartphone" width="800" height="600"><figcaption>QR scan</figcaption></figure> <figure><img loading="lazy" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop" alt="Analytics on a laptop screen" width="800" height="800"><figcaption>Websites and marketing dashboards</figcaption></figure> <figure><img loading="lazy" src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&auto=format&fit=crop" alt="Graphic design work on a desk" width="800" height="600"><figcaption>Logo and graphic design</figcaption></figure> <figure><img loading="lazy" src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=800&auto=format&fit=crop" alt="Social media apps on a phone" width="800" height="600"><figcaption>Social media management</figcaption></figure> </div> </div> </section> <!-- TESTIMONIALS --> <section class="testi" id="reviews"> <div class="wrap"> <div class="eyebrow"><svg><use href="#m-node"/></svg>Kind words</div> <h2>What early customers say</h2> <div class="t-grid"> <article class="tcard"> <div class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div> <p>Got the NFC review standee for my sweet shop. Earlier I had to beg customers for Google reviews, now they just tap while waiting for the bill. Fifteen new reviews in two weeks.</p> <b>Anil Gupta</b><span>Swaroop Nagar, Kanpur</span> </article> <article class="card tcard" style="background:rgba(255,255,255,.06);color:inherit;display:block;grid-column:auto"> <div class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div> <p style="color:#DDE1EC">Menu card sticker on every table. Prices changed twice this month and I did not reprint anything. Rudra bhai set it all up on a Sunday night.</p> <b>Mohit Tiwari</b><span>Kakadeo, Kanpur</span> </article> <article class="tcard"> <div class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div> <p>Ordered visiting cards with my logo from Lucknow. Reached in four days and worked on my first tap. Clients keep asking where I got it.</p> <b>Dr. Neha Srivastava</b><span>Gomti Nagar, Lucknow</span> </article> </div> </div> </section> <!-- PRICING --> <section id="pricing"> <div class="wrap"> <div class="eyebrow"><svg><use href="#m-node"/></svg>Price list</div> <h2>Simple, upfront prices</h2> <p class="lead">Starting prices are shown below. Final cost depends on design, quantity and print finish, and we confirm it on WhatsApp before you pay anything.</p> <div class="price-list"> <div class="pr"><div><b>NFC Digital Visiting Card</b><span>Programmed, tested, profile page included</span></div><strong>from ₹499</strong></div> <div class="pr"><div><b>NFC Google Review Card</b><span>Opens your Google review box in one tap</span></div><strong>from ₹399</strong></div> <div class="pr"><div><b>NFC Google Review Standee</b><span>For counters and reception desks</span></div><strong>from ₹699</strong></div> <div class="pr"><div><b>NFC Table Menu Sticker</b><span>Per sticker, with digital menu setup</span></div><strong>from ₹149</strong></div> <div class="pr"><div><b>QR Code Card or Standee</b><span>Printed, laminated, ready to place</span></div><strong>from ₹199</strong></div> <div class="pr"><div><b>Google Business Profile Setup</b><span>Creation, verification help and optimization</span></div><strong>from ₹999</strong></div> <div class="pr"><div><b>Logo Design</b><span>Two concepts, final files included</span></div><strong>from ₹799</strong></div> <div class="pr"><div><b>Website Design &amp; Development</b><span>Mobile-friendly, up to 5 pages</span></div><strong>from ₹4,999</strong></div> <div class="pr"><div><b>Social Media Management</b><span>Monthly posts, design and scheduling</span></div><strong>from ₹3,999 / month</strong></div> </div> <p class="note">Bulk orders for chains, clinics and restaurants get better rates. <a href="https://wa.me/918765438401?text=Hello%20Digi%20Sangam%2C%20please%20share%20bulk%20order%20pricing%20for%20my%20business." style="color:var(--accent);font-weight:700">Ask for a bulk quote on WhatsApp</a>.</p> </div> </section> <!-- CONTACT --> <section class="contact" id="contact"> <div class="wrap"> <div class="eyebrow"><svg><use href="#m-node"/></svg>Find us</div> <h2>Talk to us, we pick up</h2> <div class="c-grid"> <div class="map"> <iframe title="Digi Sangam location map, Kanpur" src="https://maps.google.com/maps?q=Kanpur%2C%20Uttar%20Pradesh%20208013%2C%20India&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe> </div> <div class="c-info"> <h3>Working hours</h3> <table class="hours"> <tr><td>Monday to Saturday</td><td>8:00 AM – 11:00 PM</td></tr> <tr><td>Sunday</td><td>WhatsApp only</td></tr> </table> <div class="methods"> <a class="m" href="tel:+915123525283"><svg><use href="#i-call"/></svg><span><small>Call</small>+91 51235 25283</span></a> <a class="m" href="https://wa.me/918765438401?text=Hello%20Digi%20Sangam%2C%20I%20would%20like%20to%20talk%20about%20my%20business%20needs." ><svg><use href="#i-wa"/></svg><span><small>WhatsApp</small>+91 87654 38401</span></a> <a class="m" href="mailto:digisangam89@gmail.com?subject=Enquiry%20for%20Digi%20Sangam"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span><small>Email</small>digisangam89@gmail.com</span></a> <a class="m" href="https://www.instagram.com/digi.sangam" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r="1" fill="currentColor"/></svg><span><small>Instagram</small>@digi.sangam</span></a> <a class="m" href="https://maps.google.com/maps?q=Kanpur%2C%20Uttar%20Pradesh%20208013%2C%20India" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800"><path d="M12 21s7-6.200 7-11a7 7 0 0 0-14 0c0 4.800 7 11 7 11z"/><circle cx="12" cy="10" r="2.500"/></svg><span><small>Address</small>Kanpur, Uttar Pradesh – 208013 · Serving Pan India</span></a> </div> </div> </div> </div> </section> </main> <footer> <div class="wrap"> <div class="f-grid"> <div> <h3>Digi Sangam</h3> <p>One Destination. Multiple Solutions. Smart digital products and services from Kanpur for businesses across India.</p> </div> <ul class="f-links"> <li><a href="#services">Products</a></li> <li><a href="#about">About</a></li> <li><a href="#pricing">Pricing</a></li> <li><a href="#reviews">Reviews</a></li> <li><a href="#contact">Contact</a></li> <li><a href="https://www.instagram.com/digi.sangam" target="_blank" rel="noopener">Instagram</a></li> </ul> <div class="f-cta"> <a class="btn btn-wa" href="https://wa.me/918765438401?text=Hello%20Digi%20Sangam%2C%20I%20want%20to%20start%20digitising%20my%20business.%20Please%20help."><svg><use href="#i-wa"/></svg>Start on WhatsApp</a> <p>Mon–Sat, 8 AM to 11 PM</p> </div> </div> <div class="built"> <span>&copy; <span id="yr">2025</span> Digi Sangam, Kanpur. All rights reserved.</span> <span class="tag">built by digi sangam</span> </div> </div> </footer> <div class="sticky-bar"> <a class="btn btn-call" href="tel:+915123525283"><svg><use href="#i-call"/></svg>Call</a> <a class="btn btn-wa" href="https://wa.me/918765438401?text=Hello%20Digi%20Sangam%2C%20I%20need%20help%20with%20NFC%20cards%20or%20digital%20solutions."><svg><use href="#i-wa"/></svg>WhatsApp</a> </div> <script> document.getElementById('yr').textContent=new Date().getFullYear(); var b=document.getElementById('burger'),n=document.getElementById('nav'); b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)}); n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false')}}); </script> </body> </html>
