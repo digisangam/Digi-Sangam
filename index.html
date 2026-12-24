@@ -1,0 +1,2851 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digi Sangam | One Destination. Multiple Solutions.</title>
+  <meta name="description" content="Digi Sangam provides smart NFC Visiting Cards, NFC Google Review Cards, NFC Review Stands, QR Display Stands, Digital Menu Cards, Website Designing, and Digital Branding across India." />
+  <meta name="keywords" content="Digi Sangam, NFC Visiting Card, NFC Google Review Card, NFC Review Stand, QR Display Stand, Digital Menu Card, Web Design, Digital Marketing" />
+  <meta name="theme-color" content="#0B192C" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Digi Sangam | Smart Digital Solutions for Modern Businesses" />
+  <meta property="og:description" content="From NFC Smart Products to Complete Digital Branding Solutions, Digi Sangam helps your business grow in the digital world." />
+  <meta property="og:type" content="website" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       DESIGN TOKENS & THEME (Deep Navy, White, Black, Gold)
+       ========================================================================== */
+    :root {
+      --navy-950: #06101E;
+      --navy-900: #0B192C;
+      --navy-800: #122643;
+      --navy-700: #1C355B;
+      --black: #0A0F1A;
+      --white: #FFFFFF;
+      --surface: #F8FAFC;
+      --surface-alt: #F1F5F9;
+      --border: #E2E8F0;
+      --text-main: #0F172A;
+      --text-muted: #475569;
+      --text-light: #94A3B8;
+      --gold-500: #D4AF37;
+      --gold-600: #B8911E;
+      --gold-soft: rgba(212, 175, 55, 0.12);
+      --success: #15803D;
+      --success-bg: #DCFCE7;
+      --danger: #B91C1C;
+      --danger-bg: #FEE2E2;
+      --whatsapp: #25D366;
+      --whatsapp-dark: #1DA851;
+
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --shadow-sm: 0 2px 8px rgba(11, 25, 44, 0.05);
+      --shadow-md: 0 10px 30px rgba(11, 25, 44, 0.08);
+      --shadow-lg: 0 20px 50px rgba(11, 25, 44, 0.14);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --container: 1200px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--text-main);
+      background-color: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, textarea, select {
+      font-family: inherit;
+    }
+
+    img, svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .section {
+      padding: 84px 0;
+    }
+
+    .section-sm {
+      padding: 56px 0;
+    }
+
+    .bg-surface {
+      background-color: var(--surface);
+    }
+
+    .bg-navy {
+      background-color: var(--navy-900);
+      color: var(--white);
+    }
+
+    /* ==========================================================================
+       TYPOGRAPHY & SECTION HEADERS
+       ========================================================================== */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--gold-600);
+      background: var(--gold-soft);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .bg-navy .eyebrow {
+      color: var(--gold-500);
+      background: rgba(212, 175, 55, 0.15);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 48px;
+    }
+
+    .section-header.center {
+      text-align: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 3vw, 2.5rem);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: var(--navy-900);
+      margin-bottom: 14px;
+    }
+
+    .bg-navy .section-title {
+      color: var(--white);
+    }
+
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+    }
+
+    .bg-navy .section-subtitle {
+      color: #CBD5E1;
+    }
+
+    /* ==========================================================================
+       BUTTONS
+       ========================================================================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      transition: transform 0.25s var(--ease), background-color 0.25s var(--ease), border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background-color: var(--navy-900);
+      color: var(--white);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--navy-800);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px);
+    }
+
+    .btn-gold {
+      background-color: var(--gold-500);
+      color: var(--navy-950);
+      font-weight: 700;
+    }
+
+    .btn-gold:hover {
+      background-color: var(--gold-600);
+      color: var(--white);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(212, 175, 55, 0.28);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border-color: var(--border);
+      color: var(--navy-900);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--navy-900);
+      background-color: var(--surface);
+    }
+
+    .btn-outline-light {
+      background-color: transparent;
+      border-color: rgba(255, 255, 255, 0.3);
+      color: var(--white);
+    }
+
+    .btn-outline-light:hover {
+      border-color: var(--gold-500);
+      color: var(--gold-500);
+    }
+
+    .btn-whatsapp {
+      background-color: var(--whatsapp);
+      color: var(--white);
+      font-weight: 700;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: var(--whatsapp-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(37, 211, 102, 0.28);
+    }
+
+    .btn-sm {
+      padding: 9px 16px;
+      font-size: 0.875rem;
+    }
+
+    .btn-block {
+      width: 100%;
+    }
+
+    /* ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== */
+    .topbar {
+      background-color: var(--navy-950);
+      color: #CBD5E1;
+      font-size: 0.8rem;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .topbar-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .topbar-links a:hover {
+      color: var(--gold-500);
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      transition: box-shadow 0.3s var(--ease);
+    }
+
+    .navbar.scrolled {
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--navy-900);
+      border: 1.5px solid var(--gold-500);
+      display: grid;
+      place-items: center;
+      color: var(--gold-500);
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: -0.04em;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.1;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      padding: 8px 13px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-main);
+      border-radius: var(--radius-sm);
+      transition: color 0.2s, background-color 0.2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--navy-900);
+      background-color: var(--surface-alt);
+    }
+
+    .nav-links a.active {
+      box-shadow: inset 0 -2px 0 var(--gold-500);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .cart-pill {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 15px;
+      background-color: var(--navy-900);
+      color: var(--white);
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: background-color 0.2s, transform 0.2s;
+    }
+
+    .cart-pill:hover {
+      background-color: var(--navy-800);
+    }
+
+    .cart-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 22px;
+      height: 22px;
+      padding: 0 6px;
+      border-radius: 999px;
+      background-color: var(--gold-500);
+      color: var(--navy-950);
+      font-size: 0.75rem;
+      font-weight: 800;
+    }
+
+    .cart-badge.bump {
+      animation: badgeBump 0.35s var(--ease);
+    }
+
+    @keyframes badgeBump {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.32); }
+      100% { transform: scale(1); }
+    }
+
+    .mobile-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--white);
+      color: var(--navy-900);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .mobile-menu {
+      display: none;
+      border-top: 1px solid var(--border);
+      background: var(--white);
+      padding: 16px 20px 22px;
+    }
+
+    .mobile-menu.open {
+      display: block;
+    }
+
+    .mobile-menu a {
+      display: block;
+      padding: 12px 10px;
+      font-weight: 600;
+      border-bottom: 1px solid var(--surface-alt);
+    }
+
+    .mobile-menu a.active {
+      color: var(--gold-600);
+    }
+
+    @media (max-width: 960px) {
+      .nav-links {
+        display: none;
+      }
+      .mobile-toggle {
+        display: inline-flex;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .topbar {
+        display: none;
+      }
+      .brand-text span {
+        display: none;
+      }
+    }
+
+    /* ==========================================================================
+       HERO SECTION & NFC ANIMATIONS
+       ========================================================================== */
+    .hero {
+      background-color: var(--navy-900);
+      color: var(--white);
+      padding: 76px 0 88px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 48px 48px;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-title {
+      font-size: clamp(2.15rem, 4.4vw, 3.4rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      margin-bottom: 20px;
+    }
+
+    .hero-title span {
+      color: var(--gold-500);
+    }
+
+    .hero-subtitle {
+      font-size: 1.12rem;
+      color: #CBD5E1;
+      max-width: 560px;
+      margin-bottom: 32px;
+      line-height: 1.65;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      padding-top: 28px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .hero-metric strong {
+      display: block;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--gold-500);
+    }
+
+    .hero-metric span {
+      font-size: 0.82rem;
+      color: #94A3B8;
+    }
+
+    /* Hero Hardware Showcase */
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 390px;
+    }
+
+    .nfc-stage {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .nfc-pulse-ring {
+      position: absolute;
+      top: 26px;
+      right: 26px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold-500);
+      display: grid;
+      place-items: center;
+      color: var(--gold-500);
+    }
+
+    .nfc-pulse-ring::after {
+      content: '';
+      position: absolute;
+      inset: -6px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold-500);
+      opacity: 0;
+      animation: nfcPulse 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+
+    @keyframes nfcPulse {
+      0% { transform: scale(0.85); opacity: 0.8; }
+      100% { transform: scale(1.65); opacity: 0; }
+    }
+
+    .showcase-card {
+      background: linear-gradient(135deg, #0A0F1A 0%, #15253E 100%);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 18px;
+      transition: transform 0.45s var(--ease), box-shadow 0.45s var(--ease);
+    }
+
+    .nfc-stage:hover .showcase-card {
+      transform: translateY(-4px) rotateX(2deg);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    .showcase-mini-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .showcase-mini {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .showcase-mini strong {
+      display: block;
+      font-size: 0.86rem;
+      color: var(--white);
+      margin-top: 8px;
+    }
+
+    .showcase-mini span {
+      font-size: 0.75rem;
+      color: #94A3B8;
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        padding: 56px 0 64px;
+      }
+    }
+
+    /* ==========================================================================
+       CARDS & GRIDS
+       ========================================================================== */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    @media (max-width: 960px) {
+      .grid-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .grid-3, .grid-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), border-color 0.3s var(--ease);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(212, 175, 55, 0.55);
+    }
+
+    .product-thumb {
+      background: var(--surface);
+      padding: 22px;
+      border-bottom: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      min-height: 205px;
+      position: relative;
+    }
+
+    .product-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--navy-900);
+      color: var(--gold-500);
+    }
+
+    .card-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .card-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin-bottom: 8px;
+    }
+
+    .card-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      flex: 1;
+    }
+
+    .price-tag {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      margin-bottom: 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .price-tag span {
+      color: var(--gold-600);
+    }
+
+    .card-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    /* Service Card */
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease), border-color 0.3s var(--ease);
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--navy-900);
+    }
+
+    .icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--navy-900);
+      color: var(--gold-500);
+      display: grid;
+      place-items: center;
+      margin-bottom: 18px;
+    }
+
+    /* Why Choose Us */
+    .feature-box {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      transition: border-color 0.25s, transform 0.25s;
+    }
+
+    .feature-box:hover {
+      border-color: var(--gold-500);
+      transform: translateY(-3px);
+    }
+
+    .feature-box h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 12px 0 6px;
+      color: var(--white);
+    }
+
+    .feature-box p {
+      font-size: 0.9rem;
+      color: #CBD5E1;
+    }
+
+    /* ==========================================================================
+       ORDER SYSTEM & SHOPPING CART
+       ========================================================================== */
+    .order-layout {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    @media (max-width: 960px) {
+      .order-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .panel {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .panel-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--navy-900);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .order-product-row {
+      display: grid;
+      grid-template-columns: 88px 1fr auto;
+      gap: 16px;
+      align-items: center;
+      padding: 16px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      margin-bottom: 14px;
+      background: var(--white);
+      transition: border-color 0.2s;
+    }
+
+    .order-product-row:hover {
+      border-color: var(--navy-700);
+    }
+
+    @media (max-width: 600px) {
+      .order-product-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .qty-control {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      background: var(--white);
+    }
+
+    .qty-btn {
+      width: 34px;
+      height: 34px;
+      border: none;
+      background: var(--surface);
+      color: var(--navy-900);
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.15s;
+    }
+
+    .qty-btn:hover {
+      background: var(--surface-alt);
+    }
+
+    .qty-val {
+      min-width: 36px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cart-item:last-child {
+      border-bottom: none;
+    }
+
+    .remove-btn {
+      background: none;
+      border: none;
+      color: var(--danger);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 4px 6px;
+    }
+
+    /* Forms */
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    @media (max-width: 560px) {
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--navy-900);
+    }
+
+    .req {
+      color: var(--danger);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 0.94rem;
+      color: var(--text-main);
+      background: var(--white);
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--navy-900);
+      box-shadow: 0 0 0 3px rgba(11, 25, 44, 0.08);
+    }
+
+    .order-summary-box {
+      background: var(--surface);
+      border: 1px dashed var(--navy-700);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+      margin: 18px 0;
+      font-size: 0.9rem;
+    }
+
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 5px 0;
+      gap: 12px;
+    }
+
+    .summary-row.total {
+      border-top: 1px solid var(--border);
+      margin-top: 8px;
+      padding-top: 10px;
+      font-weight: 800;
+      color: var(--navy-900);
+      font-size: 1rem;
+    }
+
+    /* ==========================================================================
+       SEARCH & FILTER BAR
+       ========================================================================== */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 32px;
+      padding: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-pill {
+      padding: 8px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--white);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .filter-pill.active, .filter-pill:hover {
+      background: var(--navy-900);
+      color: var(--white);
+      border-color: var(--navy-900);
+    }
+
+    .search-input-wrap {
+      position: relative;
+      min-width: 260px;
+      flex: 0 1 320px;
+    }
+
+    /* ==========================================================================
+       FAQ & TESTIMONIALS
+       ========================================================================== */
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--white);
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      padding: 18px 20px;
+      background: none;
+      border: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      text-align: left;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      cursor: pointer;
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 20px 18px;
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    .faq-item.open .faq-answer {
+      display: block;
+    }
+
+    .testimonial-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+    }
+
+    .stars {
+      color: var(--gold-500);
+      font-size: 0.95rem;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    /* ==========================================================================
+       MODAL, TOAST, FLOATING WHATSAPP, FOOTER
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(6, 16, 30, 0.72);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 2000;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      max-width: 560px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 28px;
+      box-shadow: var(--shadow-lg);
+      animation: modalIn 0.25s var(--ease);
+    }
+
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(12px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--navy-950);
+      color: var(--white);
+      padding: 12px 20px;
+      border-radius: 999px;
+      border: 1px solid var(--gold-500);
+      font-size: 0.9rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s, transform 0.25s;
+      z-index: 2500;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .floating-wa {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 1500;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--whatsapp);
+      color: var(--white);
+      padding: 13px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 12px 28px rgba(37, 211, 102, 0.35);
+      transition: transform 0.25s var(--ease), background-color 0.25s;
+    }
+
+    .floating-wa:hover {
+      background: var(--whatsapp-dark);
+      transform: translateY(-3px);
+    }
+
+    @media (max-width: 560px) {
+      .floating-wa span {
+        display: none;
+      }
+      .floating-wa {
+        padding: 14px;
+        border-radius: 50%;
+      }
+    }
+
+    .footer {
+      background: var(--navy-950);
+      color: #CBD5E1;
+      padding: 64px 0 28px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+      gap: 32px;
+      margin-bottom: 44px;
+    }
+
+    @media (max-width: 900px) {
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .footer h4 {
+      color: var(--white);
+      font-size: 1rem;
+      margin-bottom: 16px;
+    }
+
+    .footer ul {
+      list-style: none;
+    }
+
+    .footer li {
+      margin-bottom: 10px;
+      font-size: 0.9rem;
+    }
+
+    .footer a:hover {
+      color: var(--gold-500);
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: #94A3B8;
+    }
+
+    /* Scroll Reveal Animations */
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s var(--ease), transform 0.55s var(--ease);
+    }
+
+    [data-reveal].revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      [data-reveal] {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .nfc-pulse-ring::after {
+        animation: none;
+      }
+    }
+
+    .alert-error {
+      background: var(--danger-bg);
+      color: var(--danger);
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+      display: none;
+    }
+
+    .alert-success {
+      background: var(--success-bg);
+      color: var(--success);
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+  </style>
+<style>img.brand-logo{display:block;padding:0;border:0;background:none;box-shadow:none;object-fit:contain;border-radius:50%;flex-shrink:0}</style>
+<style id="premium">
+@import url("https://fonts.googleapis.com/css2?family=Marcellus&display=swap");
+:root{--navy-950:#050403;--navy-900:#0d0b07;--navy-800:#1a160d;--navy-700:#2d2614;--surface:#fbf8f0;--surface-alt:#f4eeDF;--border:#e8ddbd;--gold-500:#d9b348;--gold-600:#9a7616;--radius-md:6px;--radius-lg:10px}
+h1,h2,h3,.section-title,.hero-title,.brand-text strong{font-family:Marcellus,Georgia,serif;letter-spacing:.01em}
+.navbar,.navbar.scrolled,.mobile-menu{background:#050403;border-bottom:1px solid #6e5a20}
+.navbar .brand-text strong{color:#f1d27a}.navbar .brand-text span{color:#b9ad8c}
+.navbar .nav-links a,.mobile-menu a{color:#eee6d2}
+.navbar .nav-links a:hover,.navbar .nav-links a.active{color:#f1d27a}
+.navbar .cart-pill,.navbar .mobile-toggle{color:#f1d27a;border-color:#6e5a20;background:transparent}
+.navbar img.brand-logo{width:52px;height:52px}
+.hero,.section.bg-navy{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400' fill='none' stroke='%23d4af37' stroke-width='2'%3E%3Cg opacity='.55'%3E%3Cpath d='M400 40H250a130 130 0 0 0 0 260h150M400 70H250a100 100 0 0 0 0 200h150M400 100H260a70 70 0 0 0 0 140h140'/%3E%3Ccircle cx='250' cy='170' r='165' stroke-dasharray='2 12'/%3E%3C/g%3E%3Ccircle cx='392' cy='40' r='7'/%3E%3Ccircle cx='392' cy='270' r='7'/%3E%3C/svg%3E") right -60px top 30px/min(640px,90%) no-repeat,radial-gradient(ellipse at 75% 20%,#2b2209,#050403 65%);border-bottom:1px solid #6e5a20}
+.hero-title{font-weight:400;line-height:1.12}
+.hero-title span,.bg-navy .section-title,.hero-metric strong{background:linear-gradient(100deg,#a87f22,#fbe7a1 45%,#c99c35 75%,#f3d57e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{border-radius:3px}
+.btn-gold,.btn-primary{background:linear-gradient(135deg,#f6dd8d,#c59a2e 55%,#e9c867);color:#120e03;border:1px solid #a98422}
+.btn-gold:hover,.btn-primary:hover{filter:brightness(1.08)}
+.btn-outline-light{border-color:#d9b348;color:#f1d27a}
+.card,.service-card,.testimonial-card,.showcase-card{border:1px solid #d9c27d;box-shadow:inset 0 0 0 4px rgba(217,179,72,.08),0 14px 34px rgba(30,22,4,.09)}
+.card:hover,.service-card:hover{border-color:#b8911e}
+.section-header.center::after{content:"";display:block;width:180px;height:2px;margin:18px auto 0;background:linear-gradient(90deg,transparent,#d9b348,transparent)}
+.footer{background:#050403;border-top:2px solid #b8911e}
+a:focus-visible,button:focus-visible{outline:2px solid #d9b348;outline-offset:3px}
+</style>
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div>Smart Digital Solutions for Modern Businesses &bull; Pan-India Delivery</div>
+      <div class="topbar-links">
+        <a href="tel:+919305775601">Call: +91 9305775601</a>
+        <a href="https://wa.me/918765438401" target="_blank" rel="noopener">WhatsApp: +91 8765438401</a>
+        <a href="https://instagram.com/digi_sangam" target="_blank" rel="noopener">@digi_sangam</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Digi Sangam Home">
+        <img class="brand-mark brand-logo" alt="Digi Sangam logo">
+        <div class="brand-text">
+          <strong>Digi Sangam</strong>
+          <span>One Destination. Multiple Solutions.</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" data-route="home">Home</a></li>
+        <li><a href="#about" data-route="about">About Us</a></li>
+        <li><a href="#products" data-route="products">Products</a></li>
+        <li><a href="#services" data-route="services">Services</a></li>
+        <li><a href="#order" data-route="order">Order Now</a></li>
+        <li><a href="#contact" data-route="contact">Contact Us</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#order" class="cart-pill" aria-label="View Shopping Cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span>Cart</span>
+          <span class="cart-badge" id="navCartCount">0</span>
+        </a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile Navigation">
+      <a href="#home" data-route="home">Home</a>
+      <a href="#about" data-route="about">About Us</a>
+      <a href="#products" data-route="products">Products</a>
+      <a href="#services" data-route="services">Services</a>
+      <a href="#order" data-route="order">Order Now / Cart</a>
+      <a href="#contact" data-route="contact">Contact Us</a>
+    </nav>
+  </header>
+
+  <!-- Main Dynamic Application Container -->
+  <main id="app"></main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom: 14px;">
+            <img class="brand-mark brand-logo" alt="Digi Sangam logo">
+            <div class="brand-text">
+              <strong style="color: #fff;">Digi Sangam</strong>
+              <span style="color: #94A3B8;">One Destination. Multiple Solutions.</span>
+            </div>
+          </div>
+          <p style="font-size: 0.9rem; line-height: 1.65; max-width: 320px;">
+            Smart Digital Solutions for Modern Businesses. Helping brands upgrade with NFC Smart Products, Digital Branding, Web Designing, and Business Automation.
+          </p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#products">Our Products</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#order">Order Now</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Policies</h4>
+          <ul>
+            <li><a href="#privacy">Privacy Policy</a></li>
+            <li><a href="#terms">Terms &amp; Conditions</a></li>
+            <li><a href="#shipping">Shipping &amp; Return Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Connect With Us</h4>
+          <ul>
+            <li><strong>WhatsApp / Orders:</strong> <a href="https://wa.me/918765438401" target="_blank" rel="noopener">+91 8765438401</a></li>
+            <li><strong>Phone:</strong> <a href="tel:+919305775601">+91 930 577 5601</a></li>
+            <li><strong>Instagram:</strong> <a href="https://instagram.com/digi_sangam" target="_blank" rel="noopener">@digi_sangam</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; <span id="yearNow"></span> Digi Sangam. All rights reserved.</div>
+        <div>Smart Digital Solutions &bull; Pan-India Services</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/918765438401?text=Hello%20Digi%20Sangam%2C%20I%20would%20like%20to%20know%20more%20about%20your%20products%20and%20services."
+     target="_blank" rel="noopener" class="floating-wa" aria-label="Chat on WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.03 2c-5.51 0-9.98 4.47-9.98 9.98 0 1.76.46 3.48 1.33 4.99L2 22l5.16-1.35a9.94 9.94 0 0 0 4.87 1.27h.01c5.51 0 9.98-4.47 9.98-9.98S17.54 2 12.03 2zm5.8 14.16c-.24.69-1.42 1.31-1.97 1.39-.51.08-1.15.11-1.86-.12-.43-.14-.99-.32-1.7-.63-2.99-1.29-4.95-4.3-5.1-4.5-.15-.2-1.22-1.62-1.22-3.09s.77-2.19 1.04-2.49c.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.48.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.08.13.08.74-.16 1.43z"/>
+    </svg>
+    <span>WhatsApp Order</span>
+  </a>
+
+  <!-- Order Confirmation Modal -->
+  <div class="modal-backdrop" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+        <span class="eyebrow" style="margin:0;">Order Ready for WhatsApp</span>
+        <button type="button" id="closeModalBtn" style="background:none; border:none; font-size:1.4rem; cursor:pointer;" aria-label="Close modal">&times;</button>
+      </div>
+      <h2 id="modalTitle" style="font-size:1.35rem; color:var(--navy-900); margin-bottom:8px;">Confirm Your Order Details</h2>
+      <p style="font-size:0.92rem; color:var(--text-muted); margin-bottom:16px;">
+        Your order has been generated with a unique Order ID. Click <strong>Confirm &amp; Open WhatsApp</strong> below, then simply press <strong>Send</strong> inside WhatsApp to submit your order to Digi Sangam.
+      </p>
+      <pre id="modalSummaryPreview" style="background:var(--surface); border:1px solid var(--border); padding:14px; border-radius:8px; font-family:inherit; font-size:0.86rem; white-space:pre-wrap; margin-bottom:18px; max-height:280px; overflow-y:auto;"></pre>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a id="confirmWhatsAppLink" href="#" target="_blank" rel="noopener" class="btn btn-whatsapp" style="flex:1;">
+          Confirm &amp; Open WhatsApp
+        </a>
+        <button type="button" id="editOrderBtn" class="btn btn-outline">Edit Order</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    /* ==========================================================================
+       1. CENTRAL CONFIGURATION (Easy to update prices, products & services)
+       ========================================================================== */
+    const CONFIG = {
+      brandName: "Digi Sangam",
+      tagline: "One Destination. Multiple Solutions.",
+      whatsappNumber: "918765438401", // Official click-to-chat format (without +)
+      whatsappDisplay: "+91 8765438401",
+      phoneDisplay: "+91 930 577 5601",
+      phoneHref: "+919305775601",
+      instagramHandle: "@digi_sangam",
+      instagramUrl: "https://instagram.com/digi_sangam",
+      currency: "₹"
+    };
+
+    /**
+     * PRODUCTS CATALOG
+     * To set a fixed price, change `price: null` to a number (e.g., `price: 599`).
+     * When `price: null`, the website automatically displays "Price on Request".
+     */
+    const PRODUCTS = [
+      {
+        id: "nfc-digital-visiting-card",
+        name: "NFC Digital Visiting Cards",
+        category: "NFC Cards",
+        badge: "Bestseller",
+        price: null,
+        shortDesc: "Share your contact details, website, WhatsApp, and social links with a single tap on any smartphone.",
+        fullDesc: "Upgrade from disposable paper business cards to a custom-branded smart NFC Digital Visiting Card. Works on Android & iPhone with zero app required—simply tap or scan the backup QR code to save your profile instantly.",
+        features: [
+          "Instant tap-to-share digital business profile",
+          "Backup dynamic QR code printed cleanly on the card",
+          "Custom logo, brand colours & gold/matte finish options",
+          "Compatible with iOS & Android smartphones",
+          "Editable contact details anytime without reprinting"
+        ],
+        specs: { "Material": "Premium PVC / Metal Options", "Technology": "NTAG215 NFC + QR", "Compatibility": "Android & iPhone" }
+      },
+      {
+        id: "nfc-google-review-card",
+        name: "NFC Google Review Cards",
+        category: "NFC Cards",
+        badge: "High ROI",
+        price: null,
+        shortDesc: "Boost your 5-star Google ratings effortlessly—customers tap the card and land straight on your review box.",
+        fullDesc: "Turn happy walk-in customers into verified Google reviews in under 10 seconds. Our NFC Google Review Cards eliminate searching and friction by opening your exact Google Business review form immediately upon tap.",
+        features: [
+          "Direct link to your Google Business Profile review form",
+          "Portable pocket-sized card for sales staff & delivery teams",
+          "Dual NFC chip + backup QR code for universal access",
+          "Custom branded with your business logo and call-to-action",
+          "Zero recurring subscription fees"
+        ],
+        specs: { "Material": "Durable Waterproof PVC", "Technology": "NFC Tap + QR Code", "Ideal For": "Salons, Clinics, Retail & Services" }
+      },
+      {
+        id: "nfc-review-stand",
+        name: "NFC Review Stands",
+        category: "Smart Stands",
+        badge: "Countertop",
+        price: null,
+        shortDesc: "Sleek reception and billing-counter NFC stand designed to capture customer reviews right at checkout.",
+        fullDesc: "Designed for reception desks, billing counters, cafés, clinics, and showrooms. Customers simply tap their phone on the stand or scan the engraved QR to leave a Google review or follow your Instagram page.",
+        features: [
+          "Premium acrylic countertop display with weighted stability",
+          "Integrated high-sensitivity NFC chip + high-contrast QR",
+          "Customised with your brand identity and Google stars visual",
+          "Built for high-traffic reception & checkout desks",
+          "Instant redirection with no app installation"
+        ],
+        specs: { "Material": "Premium Cast Acrylic", "Finish": "Matte Black / Navy / White", "Placement": "Billing & Reception Desks" }
+      },
+      {
+        id: "qr-display-stand",
+        name: "QR Display Stands",
+        category: "Smart Stands",
+        badge: "Multi-Purpose",
+        price: null,
+        shortDesc: "Professional custom QR stands for UPI payments, Wi-Fi access, social media handles, or digital catalogues.",
+        fullDesc: "Present your QR codes cleanly instead of taped paper printouts. Ideal for UPI payments, Instagram follows, WhatsApp catalogue links, or multi-link business hubs with your brand logo front and centre.",
+        features: [
+          "Crisp, fade-resistant high-resolution QR printing",
+          "Custom layout for Payments, Instagram, Website, or Wi-Fi",
+          "Scratch-resistant acrylic build for long-term daily use",
+          "Available in single-sided or multi-action layouts",
+          "Tailored to match your store interior aesthetics"
+        ],
+        specs: { "Material": "Heavy-Duty Acrylic", "Use Cases": "Payments, Social Links, Catalogues", "Customization": "Full Brand Artwork" }
+      },
+      {
+        id: "nfc-digital-menu-card",
+        name: "NFC Digital Menu Cards",
+        category: "Hospitality",
+        badge: "Restaurants & Cafes",
+        price: null,
+        shortDesc: "Hygienic, interactive smart table menus for restaurants, cafés, and hotels with instant price updates.",
+        fullDesc: "Replace worn-out printed menus with smart NFC + QR Digital Menu Cards or Table Tents. Guests tap their phone to browse high-res dishes, daily specials, and combos—while you update prices or items anytime.",
+        features: [
+          "Zero reprinting costs when menu prices or dishes change",
+          "Tap NFC or scan QR directly from the dining table",
+          "Waterproof, wipe-clean surface built for hospitality",
+          "Supports WhatsApp ordering or digital menu links",
+          "Custom restaurant branding and table numbering"
+        ],
+        specs: { "Format": "Table Card / Acrylic Tent", "Technology": "NFC + Dynamic QR", "Ideal For": "Restaurants, Cafes, Lounges & Hotels" }
+      }
+    ];
+
+    const SERVICES = [
+      {
+        id: "graphic-design",
+        name: "Graphic Designing & Branding",
+        desc: "Memorable logos, brand guidelines, packaging, social creatives, and business stationery crafted to establish instant authority.",
+        icon: `<path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/>`
+      },
+      {
+        id: "website-design",
+        name: "Website Designing",
+        desc: "Fast, mobile-responsive, conversion-focused business websites and e-catalogues engineered to generate enquiries and trust.",
+        icon: `<rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>`
+      },
+      {
+        id: "digital-marketing",
+        name: "Digital Marketing",
+        desc: "Targeted social media management, Meta & Google ad campaigns, and local SEO strategies designed for measurable lead growth.",
+        icon: `<path d="M22 12h-4l-3 9L9 3l-3 9H2"/>`
+      },
+      {
+        id: "business-automation",
+        name: "Business Digital Solutions",
+        desc: "End-to-end digital workflows, smart lead capture forms, digital catalogues, and customer engagement automation.",
+        icon: `<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>`
+      },
+      {
+        id: "gbp-setup",
+        name: "Google Business Profile Setup",
+        desc: "Complete setup, verification guidance, keyword optimization, and local ranking enhancement to get discovered on Google Maps.",
+        icon: `<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>`
+      },
+      {
+        id: "whatsapp-setup",
+        name: "WhatsApp Business Setup",
+        desc: "Professional WhatsApp Business catalog, automated greetings, quick replies, and direct order-funnel integration.",
+        icon: `<path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>`
+      }
+    ];
+
+    const WHY_CHOOSE = [
+      { title: "Smart & Innovative Solutions", desc: "Practical NFC and web technologies built for everyday Indian business workflows." },
+      { title: "Affordable Business Solutions", desc: "Transparent pricing tailored for startups, local businesses, and growing enterprises." },
+      { title: "Customized Products", desc: "Every card and stand is custom-designed with your brand logo, colours, and links." },
+      { title: "Professional Design", desc: "Clean, agency-grade aesthetics that elevate how customers perceive your brand." },
+      { title: "Pan-India Services", desc: "Reliable doorstep shipping across India plus remote digital service delivery." },
+      { title: "Customer-Focused Support", desc: "Dedicated WhatsApp and phone assistance from setup to post-delivery." }
+    ];
+
+    const TESTIMONIALS = [
+      {
+        name: "Rohan Verma",
+        business: "Verma Dental Care, Kanpur",
+        text: "The NFC Review Stand at our reception doubled our Google reviews in the first month. Patients love how effortless it is."
+      },
+      {
+        name: "Ananya Kapoor",
+        business: "Studio Aura Salon",
+        text: "Digi Sangam designed our NFC Visiting Cards and revamped our Instagram branding. The finish looks executive and sleek."
+      },
+      {
+        name: "Vikram Singh",
+        business: "The Brew House Cafe",
+        text: "Switching to NFC Digital Menu Cards saved us from reprinting menus every season. Fast delivery and responsive support."
+      }
+    ];
+
+    const FAQS = [
+      {
+        q: "Do customers need an app to use Digi Sangam NFC products?",
+        a: "No app is required. Modern Android smartphones and iPhones support NFC natively—just tap the phone near the card or stand. Every product also includes a backup QR code for older devices."
+      },
+      {
+        q: "Can our NFC cards and stands be customized with our brand logo?",
+        a: "Yes. All NFC cards, review stands, QR display stands, and digital menu cards are customized with your business name, logo, and preferred colour layout before production."
+      },
+      {
+        q: "How does ordering on Digi Sangam work?",
+        a: "Simply go to the Order Now page, add one or multiple products with your required quantities, fill in your contact and delivery details, and click 'Place Order on WhatsApp'. Your complete order summary opens directly in WhatsApp."
+      },
+      {
+        q: "Do you deliver outside your city?",
+        a: "Yes, we provide Pan-India shipping for all NFC & QR physical products, and nationwide remote execution for websites, branding, and digital marketing."
+      }
+    ];
+
+    /* ==========================================================================
+       2. PRODUCT VECTOR ILLUSTRATIONS (Zero Broken Image Risk)
+       ========================================================================== */
+    function getProductSVG(productId, compact = false) {
+      const h = compact ? 74 : 152;
+      switch (productId) {
+        case "nfc-digital-visiting-card":
+          return `
+            <svg viewBox="0 0 260 160" height="${h}" role="img" aria-label="NFC Digital Visiting Card">
+              <defs>
+                <linearGradient id="cardGrad1" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#0B192C"/>
+                  <stop offset="100%" stop-color="#162E52"/>
+                </linearGradient>
+              </defs>
+              <rect x="20" y="16" width="220" height="128" rx="14" fill="url(#cardGrad1)" stroke="#D4AF37" stroke-width="2"/>
+              <rect x="38" y="36" width="32" height="24" rx="4" fill="#D4AF37" opacity="0.9"/>
+              <path d="M196 42c6 6 6 16 0 22M204 36c10 10 10 24 0 34M212 30c14 14 14 32 0 46" fill="none" stroke="#D4AF37" stroke-width="2.2" stroke-linecap="round"/>
+              <text x="38" y="106" fill="#FFFFFF" font-size="14" font-weight="700" font-family="sans-serif">DIGI SANGAM</text>
+              <text x="38" y="124" fill="#CBD5E1" font-size="9" font-family="sans-serif">SMART NFC BUSINESS CARD</text>
+              <rect x="190" y="96" width="30" height="30" rx="4" fill="#FFFFFF"/>
+              <rect x="194" y="100" width="8" height="8" fill="#0B192C"/>
+              <rect x="208" y="100" width="8" height="8" fill="#0B192C"/>
+              <rect x="194" y="114" width="8" height="8" fill="#0B192C"/>
+            </svg>`;
+        case "nfc-google-review-card":
+          return `
+            <svg viewBox="0 0 260 160" height="${h}" role="img" aria-label="NFC Google Review Card">
+              <rect x="20" y="16" width="220" height="128" rx="14" fill="#FFFFFF" stroke="#0B192C" stroke-width="2"/>
+              <rect x="20" y="16" width="220" height="36" rx="12" fill="#0B192C"/>
+              <text x="36" y="39" fill="#D4AF37" font-size="11" font-weight="700" font-family="sans-serif">REVIEW US ON GOOGLE</text>
+              <text x="36" y="80" fill="#D4AF37" font-size="18" font-family="sans-serif">★★★★★</text>
+              <text x="36" y="104" fill="#0B192C" font-size="11" font-weight="700" font-family="sans-serif">Tap Card to Rate Us</text>
+              <text x="36" y="120" fill="#64748B" font-size="8.5" font-family="sans-serif">NFC + QR Instant Link</text>
+              <rect x="184" y="74" width="38" height="38" rx="5" fill="#F1F5F9" stroke="#0B192C" stroke-width="1.5"/>
+              <circle cx="203" cy="93" r="10" fill="none" stroke="#D4AF37" stroke-width="2"/>
+            </svg>`;
+        case "nfc-review-stand":
+          return `
+            <svg viewBox="0 0 260 160" height="${h}" role="img" aria-label="NFC Review Stand">
+              <rect x="70" y="132" width="120" height="14" rx="5" fill="#0B192C"/>
+              <rect x="82" y="18" width="96" height="116" rx="10" fill="#FFFFFF" stroke="#0B192C" stroke-width="2.5"/>
+              <rect x="82" y="18" width="96" height="28" rx="8" fill="#0B192C"/>
+              <text x="130" y="36" text-anchor="middle" fill="#D4AF37" font-size="9" font-weight="700" font-family="sans-serif">TAP TO REVIEW</text>
+              <text x="130" y="64" text-anchor="middle" fill="#D4AF37" font-size="13" font-family="sans-serif">★★★★★</text>
+              <rect x="108" y="74" width="44" height="44" rx="6" fill="#0B192C"/>
+              <circle cx="130" cy="96" r="12" fill="none" stroke="#D4AF37" stroke-width="2"/>
+              <circle cx="130" cy="96" r="4" fill="#D4AF37"/>
+            </svg>`;
+        case "qr-display-stand":
+          return `
+            <svg viewBox="0 0 260 160" height="${h}" role="img" aria-label="QR Display Stand">
+              <rect x="66" y="132" width="128" height="14" rx="5" fill="#0A0F1A"/>
+              <rect x="80" y="16" width="100" height="118" rx="10" fill="#0B192C" stroke="#D4AF37" stroke-width="2"/>
+              <text x="130" y="36" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="700" font-family="sans-serif">SCAN &amp; CONNECT</text>
+              <rect x="98" y="46" width="64" height="64" rx="6" fill="#FFFFFF"/>
+              <rect x="106" y="54" width="16" height="16" fill="#0B192C"/>
+              <rect x="138" y="54" width="16" height="16" fill="#0B192C"/>
+              <rect x="106" y="86" width="16" height="16" fill="#0B192C"/>
+              <rect x="130" y="78" width="22" height="22" fill="#D4AF37"/>
+              <text x="130" y="124" text-anchor="middle" fill="#D4AF37" font-size="8" font-weight="700" font-family="sans-serif">DIGI SANGAM</text>
+            </svg>`;
+        case "nfc-digital-menu-card":
+          return `
+            <svg viewBox="0 0 260 160" height="${h}" role="img" aria-label="NFC Digital Menu Card">
+              <rect x="52" y="18" width="156" height="124" rx="12" fill="#0B192C" stroke="#D4AF37" stroke-width="2"/>
+              <text x="130" y="44" text-anchor="middle" fill="#D4AF37" font-size="11" font-weight="700" font-family="sans-serif">DIGITAL MENU</text>
+              <line x1="74" y1="54" x2="186" y2="54" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+              <rect x="76" y="66" width="44" height="44" rx="6" fill="#FFFFFF"/>
+              <rect x="82" y="72" width="10" height="10" fill="#0B192C"/>
+              <rect x="104" y="72" width="10" height="10" fill="#0B192C"/>
+              <rect x="82" y="94" width="10" height="10" fill="#0B192C"/>
+              <text x="134" y="82" fill="#FFFFFF" font-size="10" font-weight="700" font-family="sans-serif">Tap NFC or</text>
+              <text x="134" y="96" fill="#CBD5E1" font-size="9" font-family="sans-serif">Scan QR Code</text>
+              <text x="130" y="128" text-anchor="middle" fill="#D4AF37" font-size="8.5" font-weight="600" font-family="sans-serif">TABLE SMART MENU</text>
+            </svg>`;
+        default:
+          return "";
+      }
+    }
+
+    /* ==========================================================================
+       3. CART STATE & ORDER MANAGEMENT
+       ========================================================================== */
+    const CART_KEY = "digi_sangam_cart_v1";
+    const CUSTOMER_KEY = "digi_sangam_customer_v1";
+
+    let cart = loadCart();
+    let selectorQty = {};
+    PRODUCTS.forEach(p => selectorQty[p.id] = 1);
+
+    let productFilterState = { category: "All", query: "" };
+    let orderBannerMsg = "";
+
+    function loadCart() {
+      try {
+        const raw = localStorage.getItem(CART_KEY);
+        return raw ? JSON.parse(raw) : [];
+      } catch {
+        return [];
+      }
+    }
+
+    function saveCart() {
+      localStorage.setItem(CART_KEY, JSON.stringify(cart));
+      updateCartBadge(true);
+    }
+
+    function updateCartBadge(animate = false) {
+      const badge = document.getElementById("navCartCount");
+      const total = cart.reduce((sum, item) => sum + item.qty, 0);
+      badge.textContent = total;
+      if (animate) {
+        badge.classList.remove("bump");
+        void badge.offsetWidth;
+        badge.classList.add("bump");
+      }
+    }
+
+    function addToCart(productId, qty = 1) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+      const existing = cart.find(item => item.id === productId);
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        cart.push({ id: productId, qty });
+      }
+      saveCart();
+      showToast(`Added ${qty} × ${product.name} to cart`);
+    }
+
+    function updateCartQty(productId, delta) {
+      const item = cart.find(i => i.id === productId);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        cart = cart.filter(i => i.id !== productId);
+      }
+      saveCart();
+      if (getCurrentRoute().page === "order") renderOrderWidgets();
+    }
+
+    function removeFromCart(productId) {
+      cart = cart.filter(i => i.id !== productId);
+      saveCart();
+      if (getCurrentRoute().page === "order") renderOrderWidgets();
+    }
+
+    function formatPrice(price) {
+      return price === null || price === undefined ? "Price on Request" : `${CONFIG.currency}${price.toLocaleString("en-IN")}`;
+    }
+
+    function calculateTotals() {
+      let totalQty = 0;
+      let subtotal = 0;
+      let allPriced = cart.length > 0;
+      cart.forEach(item => {
+        const p = PRODUCTS.find(x => x.id === item.id);
+        if (!p) return;
+        totalQty += item.qty;
+        if (typeof p.price === "number") {
+          subtotal += p.price * item.qty;
+        } else {
+          allPriced = false;
+        }
+      });
+      return { totalQty, subtotal, allPriced };
+    }
+
+    function generateOrderId() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, "0");
+      const d = String(now.getDate()).padStart(2, "0");
+      const rand = Math.floor(1000 + Math.random() * 9000);
+      return `DS-${y}${m}${d}-${rand}`;
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    /* ==========================================================================
+       4. SHARED COMPONENT TEMPLATES
+       ========================================================================== */
+    function renderProductCard(p) {
+      return `
+        <article class="card" data-reveal>
+          <div class="product-thumb">
+            <span class="product-badge">${p.badge}</span>
+            ${getProductSVG(p.id)}
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">${p.name}</h3>
+            <p class="card-desc">${p.shortDesc}</p>
+            <div class="price-tag">Pricing: <span>${formatPrice(p.price)}</span></div>
+            <div class="card-actions">
+              <a href="#product/${p.id}" class="btn btn-outline btn-sm">View Details</a>
+              <button type="button" class="btn btn-primary btn-sm" onclick="quickOrder('${p.id}')">Order Now</button>
+            </div>
+          </div>
+        </article>`;
+    }
+
+    function renderServiceCard(s) {
+      return `
+        <article class="service-card" data-reveal>
+          <div class="icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${s.icon}</svg>
+          </div>
+          <h3 class="card-title">${s.name}</h3>
+          <p class="card-desc">${s.desc}</p>
+          <button type="button" class="btn btn-outline btn-sm" onclick="enquireService('${s.name.replace(/'/g, "\\'")}')">
+            Enquire Now
+          </button>
+        </article>`;
+    }
+
+    window.quickOrder = function (productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      addToCart(productId, 1);
+      orderBannerMsg = product ? `Added "${product.name}" to your order cart. You can adjust quantities or add more products below.` : "";
+      window.location.hash = "#order";
+    };
+
+    window.enquireService = function (serviceName) {
+      const text = encodeURIComponent(`Hello Digi Sangam, I would like to enquire about your "${serviceName}" service. Please share details.`);
+      window.open(`https://wa.me/${CONFIG.whatsappNumber}?text=${text}`, "_blank", "noopener");
+    };
+
+    /* ==========================================================================
+       5. PAGE RENDERERS (Home, About, Products, Product Detail, Services, Order, Contact, Policies)
+       ========================================================================== */
+    function pageHome() {
+      return `
+        <!-- Hero Section -->
+        <section class="hero">
+          <div class="container hero-grid">
+            <div>
+              <span class="eyebrow">Smart Digital Solutions for Modern Businesses</span>
+              <h1 class="hero-title">Your Business. <span>Smarter.</span> More Digital.</h1>
+              <p class="hero-subtitle">
+                From NFC Smart Products to Complete Digital Branding Solutions, Digi Sangam helps your business grow in the digital world.
+              </p>
+              <div class="hero-cta">
+                <a href="#products" class="btn btn-gold">Explore Products</a>
+                <a href="#order" class="btn btn-outline-light">Order Now</a>
+              </div>
+              <div class="hero-metrics">
+                <div class="hero-metric">
+                  <strong>NFC + QR</strong>
+                  <span>Tap &amp; Scan Ready</span>
+                </div>
+                <div class="hero-metric">
+                  <strong>100% Custom</strong>
+                  <span>Tailored Brand Design</span>
+                </div>
+                <div class="hero-metric">
+                  <strong>Pan-India</strong>
+                  <span>Fast Delivery &amp; Support</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-visual">
+              <div class="nfc-stage">
+                <div class="nfc-pulse-ring" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1"/>
+                  </svg>
+                </div>
+                <div class="showcase-card">
+                  <div style="font-size:0.74rem; letter-spacing:0.12em; color:#D4AF37; font-weight:700; margin-bottom:10px;">NFC SMART CARD</div>
+                  <div style="font-size:1.2rem; font-weight:800; color:#fff; margin-bottom:4px;">Digi Sangam</div>
+                  <div style="font-size:0.84rem; color:#CBD5E1; margin-bottom:18px;">One Destination. Multiple Solutions.</div>
+                  <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.78rem; color:#94A3B8;">
+                    <span>Tap to Connect Instantly</span>
+                    <span style="color:#D4AF37; font-weight:700;">iOS &amp; Android</span>
+                  </div>
+                </div>
+                <div class="showcase-mini-grid">
+                  <div class="showcase-mini">
+                    <span style="color:#D4AF37; font-size:0.85rem;">★★★★★</span>
+                    <strong>NFC Review Stands</strong>
+                    <span>Instant Google Reviews</span>
+                  </div>
+                  <div class="showcase-mini">
+                    <span style="color:#D4AF37; font-size:0.85rem;">⚡ Digital Hub</span>
+                    <strong>Web &amp; Branding</strong>
+                    <span>Complete Growth Suite</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- About Digi Sangam -->
+        <section class="section">
+          <div class="container">
+            <div class="grid-2" style="align-items:center; gap:40px;">
+              <div data-reveal>
+                <span class="eyebrow">About Digi Sangam</span>
+                <h2 class="section-title">Bridging Physical Customer Touchpoints With Smart Digital Growth</h2>
+                <p style="color:var(--text-muted); margin-bottom:14px;">
+                  Digi Sangam is a modern digital solutions brand helping businesses strengthen their online presence, accelerate customer engagement, and streamline daily operations through smart NFC hardware and creative digital services.
+                </p>
+                <p style="color:var(--text-muted); margin-bottom:24px;">
+                  Whether you are a local retail store, clinic, café, salon, or growing enterprise, we deliver customized NFC smart products alongside branding, web design, and marketing—all under one roof.
+                </p>
+                <a href="#about" class="btn btn-primary">Learn More About Us</a>
+              </div>
+              <div class="panel" data-reveal style="background:var(--surface);">
+                <div class="grid-2" style="gap:16px;">
+                  <div style="background:#fff; padding:18px; border-radius:10px; border:1px solid var(--border);">
+                    <strong style="color:var(--navy-900); display:block; margin-bottom:4px;">Smart Hardware</strong>
+                    <span style="font-size:0.86rem; color:var(--text-muted);">NFC Cards, Review Stands, QR Displays &amp; Digital Menus.</span>
+                  </div>
+                  <div style="background:#fff; padding:18px; border-radius:10px; border:1px solid var(--border);">
+                    <strong style="color:var(--navy-900); display:block; margin-bottom:4px;">Digital Identity</strong>
+                    <span style="font-size:0.86rem; color:var(--text-muted);">Custom Branding, Logos &amp; High-Speed Business Websites.</span>
+                  </div>
+                  <div style="background:#fff; padding:18px; border-radius:10px; border:1px solid var(--border);">
+                    <strong style="color:var(--navy-900); display:block; margin-bottom:4px;">Local Visibility</strong>
+                    <span style="font-size:0.86rem; color:var(--text-muted);">Google Business Profile &amp; Digital Marketing Growth.</span>
+                  </div>
+                  <div style="background:#fff; padding:18px; border-radius:10px; border:1px solid var(--border);">
+                    <strong style="color:var(--navy-900); display:block; margin-bottom:4px;">Direct Automation</strong>
+                    <span style="font-size:0.86rem; color:var(--text-muted);">WhatsApp Business Setup &amp; Seamless Customer Flows.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Our Products -->
+        <section class="section bg-surface">
+          <div class="container">
+            <div class="section-header center">
+              <span class="eyebrow">Our Products</span>
+              <h2 class="section-title">Smart NFC &amp; QR Business Products</h2>
+              <p class="section-subtitle">Engineered for instant customer interaction—custom branded for your business and ready to ship across India.</p>
+            </div>
+            <div class="grid-3">
+              ${PRODUCTS.map(renderProductCard).join("")}
+            </div>
+          </div>
+        </section>
+
+        <!-- Our Services -->
+        <section class="section">
+          <div class="container">
+            <div class="section-header center">
+              <span class="eyebrow">Our Services</span>
+              <h2 class="section-title">Complete Digital Branding &amp; Growth Services</h2>
+              <p class="section-subtitle">From designing your brand identity to setting up your online presence and automation systems.</p>
+            </div>
+            <div class="grid-3">
+              ${SERVICES.map(renderServiceCard).join("")}
+            </div>
+          </div>
+        </section>
+
+        <!-- Why Choose Digi Sangam -->
+        <section class="section bg-navy">
+          <div class="container">
+            <div class="section-header center">
+              <span class="eyebrow">Why Choose Digi Sangam?</span>
+              <h2 class="section-title">Built for Trust, Reliability &amp; Business Impact</h2>
+              <p class="section-subtitle">One Destination. Multiple Solutions—designed for businesses that value quality and speed.</p>
+            </div>
+            <div class="grid-3">
+              ${WHY_CHOOSE.map((w, i) => `
+                <div class="feature-box" data-reveal>
+                  <span style="color:var(--gold-500); font-weight:800; font-size:0.85rem;">0${i + 1}</span>
+                  <h3>${w.title}</h3>
+                  <p>${w.desc}</p>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section bg-surface">
+          <div class="container">
+            <div class="section-header center">
+              <span class="eyebrow">Client Feedback</span>
+              <h2 class="section-title">Trusted by Growing Businesses</h2>
+            </div>
+            <div class="grid-3">
+              ${TESTIMONIALS.map(t => `
+                <div class="testimonial-card" data-reveal>
+                  <div class="stars">★★★★★</div>
+                  <p style="color:var(--text-muted); font-size:0.94rem; margin-bottom:16px;">"${t.text}"</p>
+                  <strong style="display:block; color:var(--navy-900);">${t.name}</strong>
+                  <span style="font-size:0.82rem; color:var(--text-muted);">${t.business}</span>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section">
+          <div class="container" style="max-width:860px;">
+            <div class="section-header center">
+              <span class="eyebrow">Frequently Asked Questions</span>
+              <h2 class="section-title">Everything You Need to Know</h2>
+            </div>
+            ${FAQS.map((f, idx) => `
+              <div class="faq-item ${idx === 0 ? "open" : ""}">
+                <button type="button" class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+                  <span>${f.q}</span>
+                  <span>+</span>
+                </button>
+                <div class="faq-answer">${f.a}</div>
+              </div>
+            `).join("")}
+          </div>
+        </section>
+
+        <!-- Contact CTA Strip -->
+        <section class="section-sm bg-surface">
+          <div class="container">
+            <div class="panel" style="background:var(--navy-900); color:#fff; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:24px; padding:36px;">
+              <div>
+                <h2 style="font-size:1.6rem; margin-bottom:6px;">Ready to Upgrade Your Business?</h2>
+                <p style="color:#CBD5E1;">Order smart NFC products directly or connect with our team on WhatsApp.</p>
+                <div style="display:flex; flex-wrap:wrap; gap:18px; margin-top:14px; font-size:0.9rem; color:#D4AF37;">
+                  <span>WhatsApp: ${CONFIG.whatsappDisplay}</span>
+                  <span>Phone: ${CONFIG.phoneDisplay}</span>
+                  <span>Instagram: ${CONFIG.instagramHandle}</span>
+                </div>
+              </div>
+              <div style="display:flex; gap:12px; flex-wrap:wrap;">
+                <a href="#order" class="btn btn-gold">Order Products Now</a>
+                <a href="#contact" class="btn btn-outline-light">Contact Us</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function pageAbout() {
+      return `
+        <section class="section bg-navy" style="padding:56px 0;">
+          <div class="container">
+            <span class="eyebrow">About Us</span>
+            <h1 class="section-title" style="font-size:clamp(2rem,3.6vw,2.8rem);">Smart Digital Solutions for Modern Businesses</h1>
+            <p class="section-subtitle" style="max-width:700px;">One Destination. Multiple Solutions—empowering Indian businesses with smart NFC hardware, strong digital branding, and practical automation.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="grid-2" style="gap:36px; align-items:start;">
+              <div>
+                <h2 class="section-title">Who We Are</h2>
+                <p style="color:var(--text-muted); margin-bottom:14px;">
+                  Digi Sangam is a technology-driven digital solutions company specializing in NFC smart products, digital branding, web designing, digital marketing, and business automation solutions.
+                </p>
+                <p style="color:var(--text-muted); margin-bottom:14px;">
+                  We noticed that modern businesses often struggle to connect offline customer interactions with their online presence. A customer visits a store, loves the service, but forgets to leave a Google review or save the contact number. Digi Sangam solves that gap with a single tap.
+                </p>
+                <p style="color:var(--text-muted);">
+                  Alongside our custom NFC hardware, our creative and technical team builds high-converting websites, Google Business Profiles, WhatsApp Business setups, and branding systems so you never have to coordinate with multiple disconnected vendors.
+                </p>
+              </div>
+              <div class="panel bg-surface">
+                <h3 style="color:var(--navy-900); margin-bottom:14px;">Our Core Pillars</h3>
+                <ul style="list-style:none; display:grid; gap:12px;">
+                  <li style="padding:12px; background:#fff; border-radius:8px; border:1px solid var(--border);"><strong>1. NFC &amp; QR Innovation:</strong> Custom cards, stands, and menus built for effortless engagement.</li>
+                  <li style="padding:12px; background:#fff; border-radius:8px; border:1px solid var(--border);"><strong>2. Creative Branding &amp; Web:</strong> Clean, trustworthy design that turns visitors into customers.</li>
+                  <li style="padding:12px; background:#fff; border-radius:8px; border:1px solid var(--border);"><strong>3. Business Automation:</strong> Streamlined Google &amp; WhatsApp ecosystems that work 24/7.</li>
+                </ul>
+                <div style="margin-top:20px; display:flex; gap:10px; flex-wrap:wrap;">
+                  <a href="#products" class="btn btn-primary btn-sm">Explore Products</a>
+                  <a href="#services" class="btn btn-outline btn-sm">View Services</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function pageProducts() {
+      const categories = ["All", ...new Set(PRODUCTS.map(p => p.category))];
+      const filtered = PRODUCTS.filter(p => {
+        const matchCat = productFilterState.category === "All" || p.category === productFilterState.category;
+        const q = productFilterState.query.trim().toLowerCase();
+        const matchSearch = !q || p.name.toLowerCase().includes(q) || p.shortDesc.toLowerCase().includes(q);
+        return matchCat && matchSearch;
+      });
+
+      return `
+        <section class="section bg-navy" style="padding:52px 0;">
+          <div class="container">
+            <span class="eyebrow">Digital Showroom</span>
+            <h1 class="section-title">Our NFC &amp; Smart QR Products</h1>
+            <p class="section-subtitle">Select any product to inspect details or add multiple products directly to your WhatsApp order.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="filter-bar">
+              <div class="filter-pills">
+                ${categories.map(cat => `
+                  <button type="button" class="filter-pill ${productFilterState.category === cat ? "active" : ""}" onclick="setProductCategory('${cat}')">${cat}</button>
+                `).join("")}
+              </div>
+              <div class="search-input-wrap">
+                <input type="search" class="form-control" placeholder="Search products..." value="${productFilterState.query.replace(/"/g, "&quot;")}" oninput="setProductQuery(this.value)" aria-label="Search products" />
+              </div>
+            </div>
+
+            ${filtered.length ? `
+              <div class="grid-3">${filtered.map(renderProductCard).join("")}</div>
+            ` : `
+              <div class="panel" style="text-align:center; padding:48px;">
+                <h3 style="margin-bottom:8px;">No matching products found</h3>
+                <p style="color:var(--text-muted); margin-bottom:16px;">Try clearing your search filter to view all Digi Sangam products.</p>
+                <button type="button" class="btn btn-primary btn-sm" onclick="resetProductFilters()">Show All Products</button>
+              </div>
+            `}
+          </div>
+        </section>
+      `;
+    }
+
+    window.setProductCategory = function (cat) {
+      productFilterState.category = cat;
+      renderRoute();
+    };
+
+    window.setProductQuery = function (val) {
+      productFilterState.query = val;
+      renderRoute();
+    };
+
+    window.resetProductFilters = function () {
+      productFilterState = { category: "All", query: "" };
+      renderRoute();
+    };
+
+    function pageProductDetail(productId) {
+      const p = PRODUCTS.find(x => x.id === productId);
+      if (!p) {
+        return `
+          <section class="section"><div class="container" style="text-align:center;">
+            <h2>Product Not Found</h2>
+            <p style="margin:12px 0 20px; color:var(--text-muted);">The requested product could not be found.</p>
+            <a href="#products" class="btn btn-primary">Back to Products</a>
+          </div></section>`;
+      }
+
+      return `
+        <section class="section">
+          <div class="container">
+            <div style="margin-bottom:24px;">
+              <a href="#products" style="font-size:0.9rem; font-weight:600; color:var(--navy-700);">&larr; Back to All Products</a>
+            </div>
+            <div class="grid-2" style="gap:36px; align-items:start;">
+              <div class="panel" style="background:var(--surface); display:grid; place-items:center; min-height:340px;">
+                ${getProductSVG(p.id)}
+              </div>
+              <div>
+                <span class="eyebrow">${p.category} &bull; ${p.badge}</span>
+                <h1 class="section-title" style="margin-bottom:10px;">${p.name}</h1>
+                <div class="price-tag" style="font-size:1.1rem; margin-bottom:16px;">Pricing: <span>${formatPrice(p.price)}</span></div>
+                <p style="color:var(--text-muted); margin-bottom:22px;">${p.fullDesc}</p>
+
+                <h3 style="font-size:1rem; margin-bottom:10px; color:var(--navy-900);">Key Features</h3>
+                <ul style="list-style:none; display:grid; gap:8px; margin-bottom:24px;">
+                  ${p.features.map(f => `<li style="display:flex; gap:8px; font-size:0.94rem;"><span style="color:var(--gold-600); font-weight:800;">&#10003;</span><span>${f}</span></li>`).join("")}
+                </ul>
+
+                <div style="background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:16px; margin-bottom:24px;">
+                  <strong style="display:block; font-size:0.9rem; margin-bottom:8px;">Specifications</strong>
+                  ${Object.entries(p.specs).map(([k, v]) => `
+                    <div style="display:flex; justify-content:space-between; font-size:0.88rem; padding:4px 0; border-bottom:1px solid var(--border);">
+                      <span style="color:var(--text-muted);">${k}</span>
+                      <strong>${v}</strong>
+                    </div>
+                  `).join("")}
+                </div>
+
+                <div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
+                  <div class="qty-control">
+                    <button type="button" class="qty-btn" onclick="changeDetailQty(-1)">-</button>
+                    <span class="qty-val" id="detailQtyVal">1</span>
+                    <button type="button" class="qty-btn" onclick="changeDetailQty(1)">+</button>
+                  </div>
+                  <button type="button" class="btn btn-primary" onclick="addDetailToCart('${p.id}')">Add to Cart</button>
+                  <button type="button" class="btn btn-gold" onclick="orderDetailNow('${p.id}')">Order Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    let detailQty = 1;
+    window.changeDetailQty = function (delta) {
+      detailQty = Math.max(1, detailQty + delta);
+      const el = document.getElementById("detailQtyVal");
+      if (el) el.textContent = detailQty;
+    };
+    window.addDetailToCart = function (id) {
+      addToCart(id, detailQty);
+      detailQty = 1;
+      const el = document.getElementById("detailQtyVal");
+      if (el) el.textContent = "1";
+    };
+    window.orderDetailNow = function (id) {
+      addToCart(id, detailQty);
+      detailQty = 1;
+      window.location.hash = "#order";
+    };
+
+    function pageServices() {
+      return `
+        <section class="section bg-navy" style="padding:52px 0;">
+          <div class="container">
+            <span class="eyebrow">Digital Agency Services</span>
+            <h1 class="section-title">Services Built for Business Growth</h1>
+            <p class="section-subtitle">Click Enquire Now on any service to discuss custom packages directly on WhatsApp.</p>
+          </div>
+        </section>
+        <section class="section">
+          <div class="container">
+            <div class="grid-3">${SERVICES.map(renderServiceCard).join("")}</div>
+          </div>
+        </section>
+      `;
+    }
+
+    /* ==========================================================================
+       6. ADVANCED ORDER NOW PAGE (Multi-Product Selection, Cart, Summary, WhatsApp)
+       ========================================================================== */
+    function pageOrder() {
+      let savedCustomer = {};
+      try { savedCustomer = JSON.parse(localStorage.getItem(CUSTOMER_KEY) || "{}"); } catch {}
+
+      return `
+        <section class="section bg-navy" style="padding:44px 0;">
+          <div class="container">
+            <span class="eyebrow">Direct Order System</span>
+            <h1 class="section-title">Build Your Order &amp; Checkout on WhatsApp</h1>
+            <p class="section-subtitle">Select multiple NFC or QR products, adjust quantities, enter your details, and submit directly to Digi Sangam.</p>
+          </div>
+        </section>
+
+        <section class="section" style="padding-top:42px;">
+          <div class="container">
+            ${orderBannerMsg ? `<div class="alert-success">${orderBannerMsg}</div>` : ""}
+
+            <div class="order-layout">
+              <!-- Left Column: Product Selection -->
+              <div class="panel">
+                <div class="panel-title">
+                  <span>1. Select Products</span>
+                  <span style="font-size:0.84rem; font-weight:600; color:var(--text-muted);">Add multiple products</span>
+                </div>
+
+                <div id="orderProductList">
+                  ${PRODUCTS.map(p => `
+                    <div class="order-product-row">
+                      <div style="background:var(--surface); border-radius:8px; padding:6px; display:grid; place-items:center;">
+                        ${getProductSVG(p.id, true)}
+                      </div>
+                      <div>
+                        <strong style="display:block; color:var(--navy-900); font-size:1rem;">${p.name}</strong>
+                        <span style="display:block; font-size:0.84rem; color:var(--text-muted); margin-bottom:4px;">${p.shortDesc}</span>
+                        <span style="font-size:0.84rem; font-weight:700; color:var(--gold-600);">${formatPrice(p.price)}</span>
+                      </div>
+                      <div style="display:flex; flex-direction:column; align-items:flex-end; gap:8px;">
+                        <div class="qty-control">
+                          <button type="button" class="qty-btn" onclick="changeSelectorQty('${p.id}', -1)" aria-label="Decrease quantity">-</button>
+                          <span class="qty-val" id="selQty-${p.id}">${selectorQty[p.id] || 1}</span>
+                          <button type="button" class="qty-btn" onclick="changeSelectorQty('${p.id}', 1)" aria-label="Increase quantity">+</button>
+                        </div>
+                        <button type="button" class="btn btn-primary btn-sm" onclick="addSelectedProduct('${p.id}')">Add to Cart</button>
+                      </div>
+                    </div>
+                  `).join("")}
+                </div>
+              </div>
+
+              <!-- Right Column: Cart + Customer Form + Summary -->
+              <div style="display:grid; gap:24px;">
+                <div class="panel">
+                  <div class="panel-title">
+                    <span>2. Shopping Cart</span>
+                    <span class="cart-badge" id="cartPanelCount">0</span>
+                  </div>
+                  <div id="cartItemsContainer"></div>
+                </div>
+
+                <div class="panel">
+                  <div class="panel-title"><span>3. Customer &amp; Delivery Details</span></div>
+                  <div id="orderFormError" class="alert-error"></div>
+
+                  <form id="orderForm" onsubmit="handleOrderSubmit(event)" novalidate>
+                    <div class="form-grid">
+                      <div class="form-group">
+                        <label for="custName">Customer Name <span class="req">*</span></label>
+                        <input id="custName" type="text" class="form-control" required placeholder="Full name" value="${escapeAttr(savedCustomer.name)}" />
+                      </div>
+                      <div class="form-group">
+                        <label for="custBusiness">Business Name (Optional)</label>
+                        <input id="custBusiness" type="text" class="form-control" placeholder="Company / Shop name" value="${escapeAttr(savedCustomer.business)}" />
+                      </div>
+                      <div class="form-group">
+                        <label for="custMobile">Mobile Number <span class="req">*</span></label>
+                        <input id="custMobile" type="tel" class="form-control" required placeholder="10-digit WhatsApp/Mobile" value="${escapeAttr(savedCustomer.mobile)}" />
+                      </div>
+                      <div class="form-group">
+                        <label for="custEmail">Email Address (Optional)</label>
+                        <input id="custEmail" type="email" class="form-control" placeholder="name@business.com" value="${escapeAttr(savedCustomer.email)}" />
+                      </div>
+                      <div class="form-group full">
+                        <label for="custAddress">Delivery Address (Optional)</label>
+                        <input id="custAddress" type="text" class="form-control" placeholder="Street, landmark, area" value="${escapeAttr(savedCustomer.address)}" />
+                      </div>
+                      <div class="form-group">
+                        <label for="custCity">City <span class="req">*</span></label>
+                        <input id="custCity" type="text" class="form-control" required placeholder="City" value="${escapeAttr(savedCustomer.city)}" />
+                      </div>
+                      <div class="form-group">
+                        <label for="custState">State <span class="req">*</span></label>
+                        <input id="custState" type="text" class="form-control" required placeholder="State" value="${escapeAttr(savedCustomer.state)}" />
+                      </div>
+                      <div class="form-group">
+                        <label for="custPin">PIN Code (Optional)</label>
+                        <input id="custPin" type="text" maxlength="6" class="form-control" placeholder="6-digit PIN" value="${escapeAttr(savedCustomer.pin)}" />
+                      </div>
+                      <div class="form-group full">
+                        <label for="custNotes">Additional Requirements (Optional)</label>
+                        <textarea id="custNotes" rows="3" class="form-control" placeholder="Custom logo details, card colours, Google review link, or special instructions...">${escapeAttr(savedCustomer.notes)}</textarea>
+                      </div>
+                    </div>
+
+                    <div class="order-summary-box" id="liveOrderSummary"></div>
+
+                    <button type="submit" class="btn btn-whatsapp btn-block">
+                      PLACE ORDER ON WHATSAPP
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function escapeAttr(val) {
+      return val ? String(val).replace(/"/g, "&quot;").replace(/</g, "&lt;") : "";
+    }
+
+    window.changeSelectorQty = function (productId, delta) {
+      selectorQty[productId] = Math.max(1, (selectorQty[productId] || 1) + delta);
+      const el = document.getElementById(`selQty-${productId}`);
+      if (el) el.textContent = selectorQty[productId];
+    };
+
+    window.addSelectedProduct = function (productId) {
+      const qty = selectorQty[productId] || 1;
+      addToCart(productId, qty);
+      selectorQty[productId] = 1;
+      const el = document.getElementById(`selQty-${productId}`);
+      if (el) el.textContent = "1";
+      renderOrderWidgets();
+    };
+
+    function renderOrderWidgets() {
+      const cartEl = document.getElementById("cartItemsContainer");
+      const countEl = document.getElementById("cartPanelCount");
+      const summaryEl = document.getElementById("liveOrderSummary");
+      if (!cartEl || !summaryEl) return;
+
+      const { totalQty, subtotal, allPriced } = calculateTotals();
+      if (countEl) countEl.textContent = totalQty;
+
+      if (!cart.length) {
+        cartEl.innerHTML = `<p style="color:var(--text-muted); font-size:0.92rem; padding:8px 0;">Your cart is empty. Select one or more products from the left to begin.</p>`;
+      } else {
+        cartEl.innerHTML = cart.map(item => {
+          const p = PRODUCTS.find(x => x.id === item.id);
+          if (!p) return "";
+          return `
+            <div class="cart-item">
+              <div>
+                <strong style="display:block; font-size:0.94rem; color:var(--navy-900);">${p.name}</strong>
+                <span style="font-size:0.82rem; color:var(--text-muted);">${formatPrice(p.price)}</span>
+              </div>
+              <div style="display:flex; align-items:center; gap:8px;">
+                <div class="qty-control">
+                  <button type="button" class="qty-btn" onclick="updateCartQty('${p.id}', -1)">-</button>
+                  <span class="qty-val">${item.qty}</span>
+                  <button type="button" class="qty-btn" onclick="updateCartQty('${p.id}', 1)">+</button>
+                </div>
+                <button type="button" class="remove-btn" onclick="removeFromCart('${p.id}')">Remove</button>
+              </div>
+            </div>`;
+        }).join("");
+      }
+
+      summaryEl.innerHTML = `
+        <strong style="display:block; color:var(--navy-900); margin-bottom:8px;">Live Order Summary</strong>
+        ${cart.length ? cart.map(item => {
+          const p = PRODUCTS.find(x => x.id === item.id);
+          return `<div class="summary-row"><span>${p ? p.name : item.id} &times; ${item.qty}</span><span>${p && typeof p.price === "number" ? CONFIG.currency + (p.price * item.qty).toLocaleString("en-IN") : "Price on Request"}</span></div>`;
+        }).join("") : `<div class="summary-row"><span>Selected Products</span><span>None</span></div>`}
+        <div class="summary-row total">
+          <span>Total Items: ${totalQty}</span>
+          <span>${!cart.length ? "-" : (allPriced ? CONFIG.currency + subtotal.toLocaleString("en-IN") : "Price on Request")}</span>
+        </div>
+      `;
+    }
+
+    window.handleOrderSubmit = function (e) {
+      e.preventDefault();
+      const errEl = document.getElementById("orderFormError");
+      errEl.style.display = "none";
+
+      if (!cart.length) {
+        errEl.textContent = "Please add at least one product to your cart before placing an order.";
+        errEl.style.display = "block";
+        return;
+      }
+
+      const customer = {
+        name: document.getElementById("custName").value.trim(),
+        business: document.getElementById("custBusiness").value.trim(),
+        mobile: document.getElementById("custMobile").value.trim(),
+        email: document.getElementById("custEmail").value.trim(),
+        address: document.getElementById("custAddress").value.trim(),
+        city: document.getElementById("custCity").value.trim(),
+        state: document.getElementById("custState").value.trim(),
+        pin: document.getElementById("custPin").value.trim(),
+        notes: document.getElementById("custNotes").value.trim()
+      };
+
+      if (!customer.name || !customer.mobile || !customer.city || !customer.state) {
+        errEl.textContent = "Please fill in all required fields (Name, Mobile Number, City, and State).";
+        errEl.style.display = "block";
+        return;
+      }
+
+      const digits = customer.mobile.replace(/\D/g, "");
+      if (digits.length < 10) {
+        errEl.textContent = "Please enter a valid 10-digit mobile number.";
+        errEl.style.display = "block";
+        return;
+      }
+
+      localStorage.setItem(CUSTOMER_KEY, JSON.stringify(customer));
+
+      const orderId = generateOrderId();
+      const { totalQty, subtotal, allPriced } = calculateTotals();
+
+      const productLines = cart.map((item, idx) => {
+        const p = PRODUCTS.find(x => x.id === item.id);
+        const priceInfo = p && typeof p.price === "number"
+          ? `${CONFIG.currency}${(p.price * item.qty).toLocaleString("en-IN")}`
+          : "Price on Request";
+        return `${idx + 1}. ${p ? p.name : item.id} — Qty: ${item.qty} (${priceInfo})`;
+      }).join("\n");
+
+      const waMessage = [
+        `*NEW ORDER — DIGI SANGAM*`,
+        `*Order ID:* ${orderId}`,
+        ``,
+        `*SELECTED PRODUCTS:*`,
+        productLines,
+        ``,
+        `*Total Items:* ${totalQty}`,
+        `*Estimated Total:* ${allPriced ? CONFIG.currency + subtotal.toLocaleString("en-IN") : "Price on Request"}`,
+        ``,
+        `*CUSTOMER DETAILS:*`,
+        `Name: ${customer.name}`,
+        customer.business ? `Business Name: ${customer.business}` : null,
+        `Mobile: ${customer.mobile}`,
+        customer.email ? `Email: ${customer.email}` : null,
+        customer.address ? `Address: ${customer.address}` : null,
+        `City: ${customer.city}`,
+        `State: ${customer.state}`,
+        customer.pin ? `PIN Code: ${customer.pin}` : null,
+        customer.notes ? `\n*Additional Requirements:*\n${customer.notes}` : null,
+        ``,
+        `Please confirm availability and customization steps.`
+      ].filter(Boolean).join("\n");
+
+      const waUrl = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(waMessage)}`;
+
+      document.getElementById("modalSummaryPreview").textContent = waMessage;
+      document.getElementById("confirmWhatsAppLink").href = waUrl;
+      document.getElementById("orderModal").classList.add("open");
+    };
+
+    /* ==========================================================================
+       7. CONTACT & POLICY PAGES
+       ========================================================================== */
+    function pageContact() {
+      return `
+        <section class="section bg-navy" style="padding:52px 0;">
+          <div class="container">
+            <span class="eyebrow">Contact Us</span>
+            <h1 class="section-title">Let's Discuss Your Digital Requirements</h1>
+            <p class="section-subtitle">Reach out directly via WhatsApp, phone, Instagram, or send us an enquiry below.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="grid-2" style="gap:32px; align-items:start;">
+              <div style="display:grid; gap:18px;">
+                <div class="panel">
+                  <h2 style="font-size:1.2rem; color:var(--navy-900); margin-bottom:14px;">Direct Channels</h2>
+                  <div style="display:grid; gap:14px;">
+                    <a href="https://wa.me/${CONFIG.whatsappNumber}" target="_blank" rel="noopener" style="padding:14px; border:1px solid var(--border); border-radius:10px; display:block;">
+                      <strong style="display:block; color:var(--navy-900);">WhatsApp / Orders</strong>
+                      <span style="color:var(--whatsapp-dark); font-weight:700;">${CONFIG.whatsappDisplay}</span>
+                    </a>
+                    <a href="tel:${CONFIG.phoneHref}" style="padding:14px; border:1px solid var(--border); border-radius:10px; display:block;">
+                      <strong style="display:block; color:var(--navy-900);">Phone Support</strong>
+                      <span style="color:var(--text-muted); font-weight:600;">${CONFIG.phoneDisplay}</span>
+                    </a>
+                    <a href="${CONFIG.instagramUrl}" target="_blank" rel="noopener" style="padding:14px; border:1px solid var(--border); border-radius:10px; display:block;">
+                      <strong style="display:block; color:var(--navy-900);">Instagram</strong>
+                      <span style="color:var(--gold-600); font-weight:700;">${CONFIG.instagramHandle}</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="panel">
+                <h2 style="font-size:1.2rem; color:var(--navy-900); margin-bottom:14px;">Customer Enquiry Form</h2>
+                <form onsubmit="handleEnquirySubmit(event)" style="display:grid; gap:14px;">
+                  <div class="form-group">
+                    <label for="enqName">Your Name <span class="req">*</span></label>
+                    <input id="enqName" type="text" class="form-control" required placeholder="Enter your name" />
+                  </div>
+                  <div class="form-group">
+                    <label for="enqPhone">Mobile / WhatsApp Number <span class="req">*</span></label>
+                    <input id="enqPhone" type="tel" class="form-control" required placeholder="10-digit mobile number" />
+                  </div>
+                  <div class="form-group">
+                    <label for="enqTopic">Interested In</label>
+                    <select id="enqTopic" class="form-control">
+                      <option>NFC Smart Products</option>
+                      <option>Website Designing</option>
+                      <option>Graphic Designing &amp; Branding</option>
+                      <option>Digital Marketing</option>
+                      <option>Google Business Profile / WhatsApp Setup</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="enqMsg">Message <span class="req">*</span></label>
+                    <textarea id="enqMsg" rows="4" class="form-control" required placeholder="Tell us about your business requirements..."></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-whatsapp">Send Enquiry via WhatsApp</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    window.handleEnquirySubmit = function (e) {
+      e.preventDefault();
+      const name = document.getElementById("enqName").value.trim();
+      const phone = document.getElementById("enqPhone").value.trim();
+      const topic = document.getElementById("enqTopic").value;
+      const msg = document.getElementById("enqMsg").value.trim();
+      const text = encodeURIComponent(
+        `*NEW ENQUIRY — DIGI SANGAM*\nName: ${name}\nMobile: ${phone}\nTopic: ${topic}\nMessage: ${msg}`
+      );
+      window.open(`https://wa.me/${CONFIG.whatsappNumber}?text=${text}`, "_blank", "noopener");
+    };
+
+    function pagePolicy(type) {
+      const policies = {
+        privacy: {
+          title: "Privacy Policy",
+          body: `
+            <p>Digi Sangam respects your privacy and is committed to protecting the personal and business details you share while placing an order or submitting an enquiry.</p>
+            <h3>Information We Collect</h3>
+            <p>When you place an order via our interactive order system, we collect your name, business name, mobile number, email address, delivery address, city, state, PIN code, and customization instructions solely to process and deliver your order.</p>
+            <h3>How We Use Information</h3>
+            <p>Your order details are compiled locally in your browser and transmitted directly by you to Digi Sangam's official WhatsApp number (+91 8765438401). We do not sell, rent, or trade customer data to third parties.</p>
+          `
+        },
+        terms: {
+          title: "Terms & Conditions",
+          body: `
+            <p>By accessing and ordering from Digi Sangam, you agree to the following terms governing our NFC products and digital services.</p>
+            <h3>Custom Designs &amp; Proofs</h3>
+            <p>All customized NFC cards, review stands, QR stands, and digital menus are printed only after artwork confirmation with the client over WhatsApp.</p>
+            <h3>Service Deliverables</h3>
+            <p>Digital services including Graphic Design, Website Designing, Google Business Profile Setup, and Digital Marketing are governed by mutually agreed project timelines and scope.</p>
+          `
+        },
+        shipping: {
+          title: "Shipping & Return Policy",
+          body: `
+            <p>Digi Sangam delivers NFC and QR smart hardware across India through reliable courier partners.</p>
+            <h3>Dispatch &amp; Delivery</h3>
+            <p>Custom-printed products typically dispatch within 2–4 business days after artwork approval. Standard Pan-India transit takes 3–7 business days depending on your PIN code.</p>
+            <h3>Replacements &amp; Returns</h3>
+            <p>Because our products are custom-branded to your business, returns are not accepted for change of mind once printed. However, if a product arrives damaged in transit or has an NFC chip defect, we provide a prompt free replacement upon unboxing proof shared on WhatsApp (+91 8765438401) within 48 hours of delivery.</p>
+          `
+        }
+      };
+      const p = policies[type];
+      return `
+        <section class="section">
+          <div class="container" style="max-width:820px;">
+            <span class="eyebrow">Legal &amp; Policies</span>
+            <h1 class="section-title">${p.title}</h1>
+            <div class="panel" style="display:grid; gap:14px; color:var(--text-muted); line-height:1.75;">
+              ${p.body}
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    /* ==========================================================================
+       8. ROUTER, SEO METADATA & INITIALIZATION
+       ========================================================================== */
+    function getCurrentRoute() {
+      const hash = (window.location.hash || "#home").replace(/^#/, "");
+      if (hash.startsWith("product/")) {
+        return { page: "product", param: hash.slice("product/".length) };
+      }
+      const valid = ["home", "about", "products", "services", "order", "contact", "privacy", "terms", "shipping"];
+      return valid.includes(hash) ? { page: hash, param: null } : { page: "home", param: null };
+    }
+
+    function updateSEO(page, param) {
+      const metaDesc = document.querySelector('meta[name="description"]');
+      const titles = {
+        home: "Digi Sangam | Your Business. Smarter. More Digital.",
+        about: "About Us | Digi Sangam - Smart Digital Solutions",
+        products: "NFC & QR Smart Products | Digi Sangam",
+        services: "Digital Branding, Web & Marketing Services | Digi Sangam",
+        order: "Order Now & Shopping Cart | Digi Sangam",
+        contact: "Contact Digi Sangam | WhatsApp +91 8765438401",
+        privacy: "Privacy Policy | Digi Sangam",
+        terms: "Terms & Conditions | Digi Sangam",
+        shipping: "Shipping & Return Policy | Digi Sangam"
+      };
+      if (page === "product") {
+        const prod = PRODUCTS.find(x => x.id === param);
+        document.title = prod ? `${prod.name} | Digi Sangam` : "Product Details | Digi Sangam";
+        if (metaDesc && prod) metaDesc.setAttribute("content", prod.shortDesc);
+      } else {
+        document.title = titles[page] || titles.home;
+      }
+    }
+
+    function observeReveals() {
+      const els = document.querySelectorAll("[data-reveal]");
+      if (!("IntersectionObserver" in window)) {
+        els.forEach(el => el.classList.add("revealed"));
+        return;
+      }
+      const io = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("revealed");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      els.forEach(el => io.observe(el));
+    }
+
+    function renderRoute() {
+      const { page, param } = getCurrentRoute();
+      const app = document.getElementById("app");
+      updateSEO(page, param);
+
+      switch (page) {
+        case "about": app.innerHTML = pageAbout(); break;
+        case "products": app.innerHTML = pageProducts(); break;
+        case "product": app.innerHTML = pageProductDetail(param); break;
+        case "services": app.innerHTML = pageServices(); break;
+        case "order":
+          app.innerHTML = pageOrder();
+          renderOrderWidgets();
+          orderBannerMsg = "";
+          break;
+        case "contact": app.innerHTML = pageContact(); break;
+        case "privacy":
+        case "terms":
+        case "shipping":
+          app.innerHTML = pagePolicy(page);
+          break;
+        default:
+          app.innerHTML = pageHome();
+      }
+
+      document.querySelectorAll("[data-route]").forEach(link => {
+        const target = link.getAttribute("data-route");
+        const isActive = target === page || (page === "product" && target === "products");
+        link.classList.toggle("active", isActive);
+      });
+
+      document.getElementById("mobileMenu").classList.remove("open");
+      document.getElementById("mobileToggle").setAttribute("aria-expanded", "false");
+      window.scrollTo({ top: 0, behavior: "instant" });
+      observeReveals();
+    }
+
+    // Event Listeners
+    window.addEventListener("hashchange", renderRoute);
+    window.addEventListener("scroll", () => {
+      document.getElementById("navbar").classList.toggle("scrolled", window.scrollY > 12);
+    });
+
+    document.getElementById("mobileToggle").addEventListener("click", () => {
+      const menu = document.getElementById("mobileMenu");
+      const open = menu.classList.toggle("open");
+      document.getElementById("mobileToggle").setAttribute("aria-expanded", String(open));
+    });
+
+    function closeOrderModal() {
+      document.getElementById("orderModal").classList.remove("open");
+    }
+    document.getElementById("closeModalBtn").addEventListener("click", closeOrderModal);
+    document.getElementById("editOrderBtn").addEventListener("click", closeOrderModal);
+    document.getElementById("orderModal").addEventListener("click", (e) => {
+      if (e.target.id === "orderModal") closeOrderModal();
+    });
+
+    // Boot
+    document.getElementById("yearNow").textContent = new Date().getFullYear();
+    updateCartBadge(false);
+    renderRoute();
+  </script>
+<script>document.querySelectorAll("img.brand-logo").forEach(function(i){i.src="data:image/png;base64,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"});</script>
+<style id="anim">
+@media (prefers-reduced-motion:no-preference){
+.hero-grid>div>*{animation:rise .9s cubic-bezier(.22,1,.36,1) backwards}
+.hero-grid>div>:nth-child(2){animation-delay:.12s}.hero-grid>div>:nth-child(3){animation-delay:.26s}.hero-grid>div>:nth-child(4){animation-delay:.4s}.hero-grid>div>:nth-child(5){animation-delay:.54s}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}}
+.hero-title span,.bg-navy .section-title,.hero-metric strong{background-size:220% auto;animation:shine 5s linear infinite}
+.hero-grid .hero-title span{animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:220% center}}
+.hero-visual{animation:float 6s ease-in-out infinite}
+@keyframes float{50%{translate:0 -14px}}
+.navbar img.brand-logo{animation:glow 3s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 18px 3px rgba(217,179,72,.65)}}
+.btn{position:relative;overflow:hidden;transition:translate .25s,filter .25s}
+.btn:hover{translate:0 -3px}
+.btn-gold::after,.btn-primary::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:35%;background:rgba(255,255,255,.55);transform:skewX(-22deg);animation:sweep 3.6s ease-in-out infinite}
+@keyframes sweep{45%,100%{left:140%}}
+.card,.service-card,.testimonial-card{transition:translate .35s,box-shadow .35s,border-color .35s}
+.card:hover,.service-card:hover,.testimonial-card:hover{translate:0 -8px;box-shadow:0 22px 44px rgba(155,118,22,.28)}
+}
+#spark{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#9a7616,#fbe7a1);z-index:9999;pointer-events:none}
+</style>
+<div id="spark"></div>
+<script>
+(function(){
+var bar=document.getElementById("spark");
+addEventListener("scroll",function(){var m=document.documentElement.scrollHeight-innerHeight;bar.style.transform="scaleX("+(m>0?scrollY/m:0)+")"},{passive:true});
+if(matchMedia("(prefers-reduced-motion:reduce)").matches||!window.IntersectionObserver)return;
+var io=new IntersectionObserver(function(es){var n=0;es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);
+e.target.animate([{opacity:0,transform:"translateY(40px) scale(.96)"},{opacity:1,transform:"none"}],{duration:700,delay:90*(n++%6),easing:"cubic-bezier(.22,1,.36,1)",fill:"backwards"})})},{threshold:.12});
+var seen=new WeakSet();
+function scan(){document.querySelectorAll("#app .section-header,#app .card,#app .service-card,#app .testimonial-card").forEach(function(el){if(!seen.has(el)){seen.add(el);io.observe(el)}})}
+new MutationObserver(scan).observe(document.getElementById("app"),{childList:true,subtree:true});scan();
+})();
+</script>
+</body>
+</html>
